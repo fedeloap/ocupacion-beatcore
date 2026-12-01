@@ -10180,3 +10180,501 @@ captured_at,plataforma,estudio,centro_beatcore,sede,clase_id,clase,inicio_local,
 2026-12-01 16:38:47,marianatek,RED SPOT VLC,Valencia,Valencia,8935,FORM — RED,2026-12-01 17:10,,11,3,8,,False,False,0
 2026-12-01 16:38:47,marianatek,RED SPOT VLC,Valencia,Valencia,8939,FLOW — RED,2026-12-01 18:10,,11,9,2,,False,False,0
 2026-12-01 16:38:47,marianatek,RED SPOT VLC,Valencia,Valencia,8944,FORM — RED,2026-12-01 19:10,,11,7,4,,False,False,0
+2026-12-01 17:08:46,momence,AMA Studio,Salamanca,AMA Studio: Lagasca,147322150,Classic Lagree [Spanish Class],2026-12-01 17:30,50,10,3,7,,False,False,False
+2026-12-01 17:08:46,momence,AMA Studio,Chamberí,AMA Studio: Juan de Austria,147317131,Classic Lagree [Spanish Class],2026-12-01 18:00,50,8,2,6,,False,False,False
+2026-12-01 17:08:46,momence,AMA Studio,Salamanca,AMA Studio: Lagasca,147322168,Classic Lagree [Spanish Class],2026-12-01 18:30,50,10,4,6,,False,False,False
+2026-12-01 17:08:46,momence,AMA Studio,Chamberí,AMA Studio: Juan de Austria,147317132,Classic Lagree [English Class],2026-12-01 19:00,50,8,5,3,,False,False,False
+2026-12-01 17:08:46,momence,AMA Studio,Salamanca,AMA Studio: Lagasca,147554859,Classic Lagree [Spanish Class],2026-12-01 19:30,50,10,5,5,,False,False,False
+2026-12-01 17:08:46,momence,AMA Studio,Chamberí,AMA Studio: Juan de Austria,147554369,Classic Lagree [English Class],2026-12-01 20:00,50,8,4,4,,False,False,False
+2026-12-01 17:08:46,momence,Mooves Studio,,Mooves Studio Ponzano,139969159,Funcional: Full Body Workout,2026-12-01 17:00,50,14,3,11,,False,False,False
+2026-12-01 17:08:46,momence,Mooves Studio,Chamberí,Mooves Studio Olavide,143076817,Pilates Sculpt,2026-12-01 17:30,50,14,8,6,,False,False,False
+2026-12-01 17:08:46,momence,Mooves Studio,,Mooves Studio Ponzano,139972236,Funcional: Lower Body,2026-12-01 18:00,50,8,8,0,,True,False,False
+2026-12-01 17:08:46,momence,Mooves Studio,,Mooves Studio Ponzano,144560454,Barré,2026-12-01 18:00,50,18,8,10,,False,False,False
+2026-12-01 17:08:46,momence,Mooves Studio,Chamberí,Mooves Studio Olavide,139973794,Tone & Stretching,2026-12-01 18:30,50,14,10,4,,False,False,False
+2026-12-01 17:08:46,momence,Mooves Studio,,Mooves Studio Ponzano,139976364,Funcional: Lower Body,2026-12-01 19:00,50,8,8,0,,True,False,False
+2026-12-01 17:08:46,momence,Mooves Studio,,Mooves Studio Ponzano,139976423,Tone & Stretching,2026-12-01 19:00,50,16,16,0,,True,False,False
+2026-12-01 17:08:46,momence,Mooves Studio,Chamberí,Mooves Studio Olavide,139979275,Pilates Sculpt,2026-12-01 19:30,50,14,12,2,,False,False,False
+2026-12-01 17:08:46,momence,Mooves Studio,,Mooves Studio Ponzano,139979893,Funcional: Lower Body,2026-12-01 20:00,50,8,8,0,,True,False,False
+2026-12-01 17:08:46,momence,Mooves Studio,,Mooves Studio Ponzano,139979554,Pilates,2026-12-01 20:00,50,16,14,2,,False,False,False
+2026-12-01 17:08:46,momence,Mooves Studio,Chamberí,Mooves Studio Olavide,139981506,Power Sculpt,2026-12-01 20:30,50,14,4,10,,False,False,False
+2026-12-01 17:08:46,momence,Mooves Studio,,Mooves Studio Ponzano,143080302,Funcional: Full Body Workout,2026-12-01 21:00,50,8,8,0,,True,False,False
+2026-12-01 17:08:46,momence,Mooves Studio,,Mooves Studio Ponzano,143078332,Barré,2026-12-01 21:00,50,18,15,3,,False,False,False
+2026-12-01 17:08:46,momence,Olimpia - The Wellness Circuit,,"Recovery Room - Calle de Hortaleza, 110",132846146,Recovery: 45' (Infrared Sauna Only),2026-12-01 17:00,45,1,0,1,,False,False,False
+2026-12-01 17:08:46,momence,Olimpia - The Wellness Circuit,,"Infrared Room - Calle de Hortaleza, 110",132851146,Recovery: 25' (Infrared Sauna Only),2026-12-01 17:00,25,1,0,1,,False,False,False
+2026-12-01 17:08:46,momence,Olimpia - The Wellness Circuit,Chamberí,"Reformer Room - Calle de Hortaleza, 110",141819598,Reformer: Full Body Sculpt,2026-12-01 17:00,50,8,5,3,,False,False,False
+2026-12-01 17:08:46,momence,Olimpia - The Wellness Circuit,,"Recovery Room - Calle de Hortaleza, 110",132846193,Recovery: 45' (Infrared Sauna Only),2026-12-01 18:00,45,1,0,1,,False,False,False
+2026-12-01 17:08:46,momence,Olimpia - The Wellness Circuit,,"Infrared Room - Calle de Hortaleza, 110",132851207,Recovery: 25' (Infrared Sauna Only),2026-12-01 18:00,25,1,0,1,,False,False,False
+2026-12-01 17:08:46,momence,Olimpia - The Wellness Circuit,,"Recovery Room - Calle de Orense, 69",132856715,Recovery: 45' (Infrared Sauna & Cold Plunge),2026-12-01 18:00,45,1,0,1,,False,False,False
+2026-12-01 17:08:46,momence,Olimpia - The Wellness Circuit,,"Reformer Room - Calle de Orense, 69",141890673,Reformer: Cardio & Tone,2026-12-01 18:00,50,10,6,4,,False,False,False
+2026-12-01 17:08:46,momence,Olimpia - The Wellness Circuit,Chamberí,"Reformer Room - Calle de Hortaleza, 110",141791835,Reformer: Cardio & Tone,2026-12-01 18:00,50,8,2,6,,False,False,False
+2026-12-01 17:08:46,momence,Olimpia - The Wellness Circuit,,"Mat Room - Calle de Orense, 69",141716603,Mat: Pilates Sculpt (Hot),2026-12-01 18:15,50,12,9,3,,False,False,False
+2026-12-01 17:08:46,momence,Olimpia - The Wellness Circuit,,"Recovery Room - Calle de Hortaleza, 110",132846247,Recovery: 45' (Infrared Sauna Only),2026-12-01 19:00,45,1,0,1,,False,False,False
+2026-12-01 17:08:46,momence,Olimpia - The Wellness Circuit,,"Infrared Room - Calle de Hortaleza, 110",132851247,Recovery: 25' (Infrared Sauna Only),2026-12-01 19:00,25,1,0,1,,False,False,False
+2026-12-01 17:08:46,momence,Olimpia - The Wellness Circuit,,"Recovery Room - Calle de Orense, 69",132856782,Recovery: 45' (Infrared Sauna & Cold Plunge),2026-12-01 19:00,45,1,0,1,,False,False,False
+2026-12-01 17:08:46,momence,Olimpia - The Wellness Circuit,,"Reformer Room - Calle de Orense, 69",141893600,Reformer: Booty Core Blast,2026-12-01 19:00,50,10,10,0,,True,False,False
+2026-12-01 17:08:46,momence,Olimpia - The Wellness Circuit,Chamberí,"Reformer Room - Calle de Hortaleza, 110",141845886,Reformer: Power Legs & Glutes,2026-12-01 19:00,50,8,6,2,,False,False,False
+2026-12-01 17:08:46,momence,Olimpia - The Wellness Circuit,,"Mat Room - Calle de Orense, 69",141716704,Mat: Pilates Sculpt (Hot),2026-12-01 19:30,50,12,7,5,,False,False,False
+2026-12-01 17:08:46,momence,Olimpia - The Wellness Circuit,,"Recovery Room - Calle de Hortaleza, 110",132846368,Recovery: 45' (Infrared Sauna Only),2026-12-01 20:00,45,1,0,1,,False,False,False
+2026-12-01 17:08:46,momence,Olimpia - The Wellness Circuit,,"Infrared Room - Calle de Hortaleza, 110",132851312,Recovery: 25' (Infrared Sauna Only),2026-12-01 20:00,25,1,0,1,,False,False,False
+2026-12-01 17:08:46,momence,Olimpia - The Wellness Circuit,,"Recovery Room - Calle de Orense, 69",132856828,Recovery: 45' (Infrared Sauna & Cold Plunge),2026-12-01 20:00,45,1,1,0,,True,False,False
+2026-12-01 17:08:46,momence,Olimpia - The Wellness Circuit,,"Reformer Room - Calle de Orense, 69",141898388,Reformer: Power Legs & Glutes,2026-12-01 20:00,50,10,9,1,,False,False,False
+2026-12-01 17:08:46,momence,Olimpia - The Wellness Circuit,Chamberí,"Reformer Room - Calle de Hortaleza, 110",141821199,Reformer: Booty Core Blast,2026-12-01 20:00,50,8,4,4,,False,False,False
+2026-12-01 17:08:46,momence,Prana House,Chamberí,Prana House,136972939,Sculpt 50',2026-12-01 18:00,50,17,17,0,,True,False,False
+2026-12-01 17:08:46,momence,Prana House,Chamberí,Prana House,136973467,Barre 45',2026-12-01 19:00,45,16,16,0,,True,False,False
+2026-12-01 17:08:46,momence,Prana House,Chamberí,Prana House,136973539,Power Pilates 50' (English),2026-12-01 20:00,50,18,12,6,,False,False,False
+2026-12-01 17:08:46,momence,Casa Kavi,Chamberí,Sala Asana,143960631,Vinyasa Journey (ESP & ENG),2026-12-01 18:00,60,18,14,4,,False,False,False
+2026-12-01 17:08:46,momence,Casa Kavi,Chamberí,Sala Moksha,142642934,CHI-KUNG,2026-12-01 18:10,60,8,4,4,,False,False,False
+2026-12-01 17:08:46,momence,Casa Kavi,Chamberí,Sala Asana,139977708,Connective Myofascial Yoga Flow (ESP & ENG),2026-12-01 19:15,75,19,19,0,,True,False,False
+2026-12-01 17:08:46,momence,Casa Kavi,Chamberí,Sala Moksha,145443444,Himalayan Breathwork (ESP & ENG),2026-12-01 19:30,45,12,3,9,,False,False,False
+2026-12-01 17:08:46,momence,Casa Kavi,Chamberí,Sala Asana,142022365,Yin Yoga Myofascial (ESP & ENG),2026-12-01 20:40,60,18,6,12,,False,False,False
+2026-12-01 17:08:46,momence,DAN'S,Chamberí,DAN'S Barcelo - studio FRIDA KAHLO,128109462,REFORMER(Total Body + Abs)  ,2026-12-01 17:00,50,9,5,4,,False,False,False
+2026-12-01 17:08:46,momence,DAN'S,Salamanca,DAN'S Salamanca - studio FRIDA KAHLO,127016221,REFORMER STRENGTH (Total Body + Abs)  ,2026-12-01 17:15,50,18,7,11,,False,False,False
+2026-12-01 17:08:46,momence,DAN'S,Salamanca,DAN'S Salamanca - studio CELIA CRUZ,127011869,SCULPT + BURN (Total Body),2026-12-01 17:30,50,15,15,0,,True,False,False
+2026-12-01 17:08:46,momence,DAN'S,Salamanca,DAN'S Salamanca - studio SHAKIRA,127911114,FUERZA (Total Body+ Abs),2026-12-01 17:30,50,12,12,0,,True,False,False
+2026-12-01 17:08:46,momence,DAN'S,Chamberí,DAN'S Barcelo - studio CELIA CRUZ,127016329,MAT PILATES  (Total Body + Abs),2026-12-01 17:30,50,20,9,11,,False,False,False
+2026-12-01 17:08:46,momence,DAN'S,Chamberí,DAN'S Barcelo - studio SHAKIRA,135354051,FUERZA (Total Body+ Abs),2026-12-01 17:30,50,8,8,0,,True,False,False
+2026-12-01 17:08:46,momence,DAN'S,Chamberí,DAN'S Barcelo - studio FRIDA KAHLO,128109513,REFORMER(Total Body + Abs)  ,2026-12-01 18:00,50,9,9,0,,True,False,False
+2026-12-01 17:08:46,momence,DAN'S,Salamanca,DAN'S Salamanca - studio FRIDA KAHLO,127019635,REFORMER(Total Body + Abs)  ,2026-12-01 18:15,50,23,23,0,,True,False,False
+2026-12-01 17:08:46,momence,DAN'S,Salamanca,DAN'S Salamanca -studio CARMEN MIRANDA,139973102,FACE WORKOUT (Entrenamiento facial),2026-12-01 18:15,45,1,0,1,,False,False,False
+2026-12-01 17:08:46,momence,DAN'S,Chamberí,DAN'S Barcelo - studio SHAKIRA,127018080,FUERZA (Total Body+ Abs),2026-12-01 18:20,50,8,7,1,,False,False,False
+2026-12-01 17:08:46,momence,DAN'S,Salamanca,DAN'S Salamanca - studio CELIA CRUZ,127018564,BAILE + FUERZA (Upper Body + Abs),2026-12-01 18:30,50,18,18,0,,True,False,False
+2026-12-01 17:08:46,momence,DAN'S,Chamberí,DAN'S Barcelo - studio CELIA CRUZ,127900317,BAILE + FUERZA (Upper Body + Abs),2026-12-01 18:30,50,36,21,15,,False,False,False
+2026-12-01 17:08:46,momence,DAN'S,Salamanca,DAN'S Salamanca - studio SHAKIRA,142256704,FUERZA (Total Body+ Abs),2026-12-01 18:30,50,12,12,0,,True,False,False
+2026-12-01 17:08:46,momence,DAN'S,Salamanca,DAN'S Salamanca -studio CARMEN MIRANDA,138965600,FISIOTERAPIA O STRETCHING ,2026-12-01 18:30,40,1,0,1,,False,True,False
+2026-12-01 17:08:46,momence,DAN'S,Salamanca,DAN'S Salamanca -studio CARMEN MIRANDA,139976554,FACE WORKOUT (Entrenamiento facial),2026-12-01 19:00,45,1,0,1,,False,False,False
+2026-12-01 17:08:46,momence,DAN'S,Chamberí,DAN'S Barcelo - studio FRIDA KAHLO,128109585,REFORMER(Total Body + Abs)  ,2026-12-01 19:00,50,9,9,0,,True,False,False
+2026-12-01 17:08:46,momence,DAN'S,Chamberí,DAN'S Barcelo - studio SHAKIRA,127900816,FUERZA (Total Body+ Abs),2026-12-01 19:10,50,8,8,0,,True,False,False
+2026-12-01 17:08:46,momence,DAN'S,Salamanca,DAN'S Salamanca - studio FRIDA KAHLO,127022383,REFORMER STRENGTH (Total Body + Abs)  ,2026-12-01 19:15,50,23,23,0,,True,False,False
+2026-12-01 17:08:46,momence,DAN'S,Salamanca,DAN'S Salamanca -studio CARMEN MIRANDA,138965737,FISIOTERAPIA O STRETCHING ,2026-12-01 19:15,40,1,0,1,,False,True,False
+2026-12-01 17:08:46,momence,DAN'S,Salamanca,DAN'S Salamanca - studio CELIA CRUZ,127021756,BAILE + FUERZA (Upper Body + Abs),2026-12-01 19:30,50,36,29,7,,False,False,False
+2026-12-01 17:08:46,momence,DAN'S,Salamanca,DAN'S Salamanca - studio SHAKIRA,127022662,FUERZA (Total Body+ Abs),2026-12-01 19:30,50,12,12,0,,True,False,False
+2026-12-01 17:08:46,momence,DAN'S,Chamberí,DAN'S Barcelo - studio CELIA CRUZ,127022249,BAILE + FUERZA (Upper Body + Abs),2026-12-01 19:30,50,36,20,16,,False,False,False
+2026-12-01 17:08:46,momence,DAN'S,Salamanca,DAN'S Salamanca -studio CARMEN MIRANDA,139979303,FACE WORKOUT (Entrenamiento facial),2026-12-01 19:45,45,1,0,1,,False,False,False
+2026-12-01 17:08:46,momence,DAN'S,Salamanca,DAN'S Salamanca -studio CARMEN MIRANDA,138965780,FISIOTERAPIA O STRETCHING ,2026-12-01 20:00,40,1,0,1,,False,True,False
+2026-12-01 17:08:46,momence,DAN'S,Chamberí,DAN'S Barcelo - studio FRIDA KAHLO,128109666,REFORMER(Total Body + Abs)  ,2026-12-01 20:00,50,9,9,0,,True,False,False
+2026-12-01 17:08:46,momence,DAN'S,Chamberí,DAN'S Barcelo - studio SHAKIRA,128311596,FUERZA (Total Body+ Abs),2026-12-01 20:00,50,8,8,0,,True,False,False
+2026-12-01 17:08:46,momence,DAN'S,Salamanca,DAN'S Salamanca - studio FRIDA KAHLO,127024520,REFORMER(Total Body + Abs)  ,2026-12-01 20:15,50,23,23,0,,True,False,True
+2026-12-01 17:08:46,momence,DAN'S,Salamanca,DAN'S Salamanca - studio CELIA CRUZ,142428971,COREOGRAFÍA (Pop Hits),2026-12-01 20:30,50,28,14,14,,False,False,False
+2026-12-01 17:08:46,momence,DAN'S,Chamberí,DAN'S Barcelo - studio CELIA CRUZ,127902384,CARDIO DANCE(Azucarrr) ,2026-12-01 20:30,50,28,5,23,,False,False,False
+2026-12-01 17:08:46,momence,DAN'S,Salamanca,DAN'S Salamanca - studio SHAKIRA,127024565,FUERZA (Total Body+ Abs),2026-12-01 20:30,50,12,12,0,,True,False,False
+2026-12-01 17:08:46,momence,DAN'S,Chamberí,DAN'S Barcelo - studio SHAKIRA,135354005,FUERZA (Total Body+ Abs),2026-12-01 20:50,50,8,3,5,,False,False,False
+2026-12-01 17:08:46,momence,B3B Ayala,Salamanca,B3B AYALA,146129251,B3B Power,2026-12-01 18:00,50,40,15,25,,False,False,False
+2026-12-01 17:08:46,momence,B3B Ayala,Salamanca,B3B AYALA,146132631,B3B Original,2026-12-01 19:00,50,40,24,16,,False,False,False
+2026-12-01 17:08:46,momence,B3B Ayala,Salamanca,B3B AYALA,146140010,B3B Original,2026-12-01 20:00,50,40,19,21,,False,False,False
+2026-12-01 17:08:46,momence,B3B Ayala,Salamanca,B3B AYALA,146142491,B3B Barre,2026-12-01 21:00,50,40,10,30,,False,False,False
+2026-12-01 17:08:46,momence,Boutique Barre,Salamanca,Boutique Barre Goya,142535819,Barre Technique,2026-12-01 17:45,50,17,15,2,,False,False,False
+2026-12-01 17:08:46,momence,Boutique Barre,Chamberí,Boutique Barre Chamberí,142590680,Barre Technique,2026-12-01 17:45,50,15,13,2,,False,False,False
+2026-12-01 17:08:46,momence,Boutique Barre,Salamanca,Boutique Barre Goya,142535837,Barre Technique,2026-12-01 19:00,50,17,16,1,,False,False,False
+2026-12-01 17:08:46,momence,Boutique Barre,Chamberí,Boutique Barre Chamberí,142590717,Barre Technique,2026-12-01 19:00,50,15,15,0,,True,False,False
+2026-12-01 17:08:46,momence,Boutique Barre,Salamanca,Boutique Barre Goya,142535867,Barre Technique,2026-12-01 20:10,50,17,15,2,,False,False,False
+2026-12-01 17:08:46,momence,Boutique Barre,Chamberí,Boutique Barre Chamberí,142590709,Barre Technique,2026-12-01 20:10,50,15,11,4,,False,False,False
+2026-12-01 17:08:46,momence,TRIB3 Chamberí,Chamberí,TRIB3 Chamberi,141446418,STRENGTH 45' – UPPER BODY,2026-12-01 17:15,60,14,7,7,,False,False,False
+2026-12-01 17:08:46,momence,TRIB3 Chamberí,Chamberí,TRIB3 Chamberi,139973021,TRIB3 WORKOUT,2026-12-01 18:15,60,21,21,0,,True,False,False
+2026-12-01 17:08:46,momence,TRIB3 Chamberí,Chamberí,TRIB3 Chamberi,139977621,TRIB3 WORKOUT,2026-12-01 19:15,60,21,21,0,,True,False,False
+2026-12-01 17:08:46,momence,TRIB3 Chamberí,Chamberí,TRIB3 Chamberi,139980508,TRIB3 WORKOUT,2026-12-01 20:15,60,21,20,1,,False,False,False
+2026-12-01 17:08:46,momence,Senda Studio,Diagonal,Senda Studio,142363732,Vinyasa Flow [ESP/ENG],2026-12-01 18:00,60,16,10,6,,False,False,False
+2026-12-01 17:08:46,momence,Senda Studio,Diagonal,,142366226,Vinyasa Flow online [ESP/ENG],2026-12-01 18:00,60,,2,,,,False,False
+2026-12-01 17:08:46,momence,Senda Studio,Diagonal,Senda Studio,145895074,Power Yoga [ENG],2026-12-01 19:15,60,16,11,5,,False,False,False
+2026-12-01 17:08:46,momence,Senda Studio,Diagonal,,145895117,Power Yoga [ENG] online,2026-12-01 19:15,60,,0,,,,False,False
+2026-12-01 17:08:46,momence,Senda Studio,Diagonal,Senda Studio,142392867,Candlelight Stretch & Yoga Nidra [ESP],2026-12-01 20:30,60,15,7,8,,False,False,False
+2026-12-01 17:08:46,momence,Senda Studio,Diagonal,,142393005,Candlelight Stretch & Yoga Nidra [ESP] Online,2026-12-01 20:30,60,,1,,,,False,False
+2026-12-01 17:08:46,momence,MOODBODY,Diagonal,Moodbody,139555407,BodyDefine,2026-12-01 17:15,45,16,9,7,,False,False,False
+2026-12-01 17:08:46,momence,MOODBODY,Diagonal,Moodbody,139559353,Define ,2026-12-01 18:30,45,16,16,0,,True,False,False
+2026-12-01 17:08:46,momence,MOODBODY,Diagonal,Moodbody,139565828,30-30,2026-12-01 19:45,60,16,9,7,,False,False,False
+2026-12-01 17:08:46,momence,PILAT3S Gràcia,Diagonal,PILAT3S Gracia,139973108,PILAT3S TONE,2026-12-01 18:15,50,18,16,2,,False,False,False
+2026-12-01 17:08:46,momence,PILAT3S Gràcia,Diagonal,PILAT3S Gracia,139977637,PILAT3S POWER,2026-12-01 19:15,50,18,15,3,,False,False,False
+2026-12-01 17:08:46,momence,PILAT3S Gràcia,Diagonal,PILAT3S Gracia,139980881,PILAT3S Align,2026-12-01 20:30,50,18,6,12,,False,False,False
+2026-12-01 17:08:46,momence,Human Pilates,Diagonal,"Human Pilates Córsega 423 , Bajos",145212315,Pilates con Máquinas,2026-12-01 17:00,55,4,4,0,,True,False,False
+2026-12-01 17:08:46,momence,Human Pilates,Diagonal,"Human Pilates Córsega 423 , Bajos",139972256,Pilates con Máquinas,2026-12-01 18:00,55,4,4,0,,True,False,False
+2026-12-01 17:08:46,momence,Human Pilates,Diagonal,"Human Pilates Córsega 423 , Bajos",145212346,Pilates con Máquinas,2026-12-01 19:00,55,4,4,0,,True,False,False
+2026-12-01 17:08:46,momence,Dharma Estudio,Diagonal,Dharma estudio,127003423, Reformer | Pilates & Torre,2026-12-01 17:00,50,6,5,1,,False,False,False
+2026-12-01 17:08:46,momence,Dharma Estudio,Diagonal,Dharma estudio,127017743,Reformer | Pilates,2026-12-01 18:00,50,6,6,0,,True,False,False
+2026-12-01 17:08:46,momence,Dharma Estudio,Diagonal,Dharma estudio,127021209,Reformer | Pilates,2026-12-01 19:00,50,6,5,1,,False,False,False
+2026-12-01 17:08:46,momence,Dharma Estudio,Diagonal,Dharma estudio,127023284, Reformer | Pilates & Torre,2026-12-01 20:00,50,6,6,0,,True,False,False
+2026-12-01 17:08:46,momence,Corehaus,Diagonal,Corehaus,147794995,Full Body (Leg Wrap & Chest),2026-12-01 18:15,50,10,10,0,,True,False,False
+2026-12-01 17:08:46,momence,Corehaus,Diagonal,Corehaus,147796268,(ES)ADVANCED CLASS 🌶️,2026-12-01 19:15,50,10,5,5,,False,False,False
+2026-12-01 17:08:46,momence,Corehaus,Diagonal,Corehaus,147794999,(ES)Full Body (Leg Wrap & Chest),2026-12-01 20:15,50,10,3,7,,False,False,False
+2026-12-01 17:08:46,momence,Casa Barré,Salamanca,Casa Barré - Ayala,147660628,Force,2026-12-01 18:00,50,20,5,15,,False,False,False
+2026-12-01 17:08:46,momence,Casa Barré,Salamanca,Casa Barré - Ayala,147661101,Resistance ,2026-12-01 19:15,55,20,19,1,,False,False,False
+2026-12-01 17:08:46,momence,Casa Barré,Salamanca,Casa Barré - Ayala,147659790,Interval,2026-12-01 20:30,60,20,18,2,,False,False,False
+2026-12-01 17:08:46,momence,B3B Retiro,Salamanca,B3B Retiro,144153103,B3B Barre,2026-12-01 18:00,50,28,16,12,,False,False,False
+2026-12-01 17:08:46,momence,B3B Retiro,Salamanca,B3B Retiro,144156771,B3B Strength,2026-12-01 19:00,50,28,22,6,,False,False,False
+2026-12-01 17:08:46,momence,B3B Retiro,Salamanca,B3B Retiro,144159315,B3B Power,2026-12-01 20:00,50,28,10,18,,False,False,False
+2026-12-01 17:08:46,momence,Yogalates House,Salamanca,Yogalates House,142856059,House Inversions Lab (ENG/ESP),2026-12-01 18:00,60,15,2,13,,False,False,False
+2026-12-01 17:08:46,momence,Yogalates House,Salamanca,Yogalates House,142856157,75 min House Ashtanga Yoga (ENG/ESP),2026-12-01 19:15,75,25,11,14,,False,False,False
+2026-12-01 17:08:46,momence,Studio 130,Valencia,Studio130,136503336,Total Form Apta embarazadas,2026-12-01 17:00,50,8,5,3,,False,False,False
+2026-12-01 17:08:46,momence,Studio 130,Valencia,Studio130,136560309,Total Form ,2026-12-01 18:00,50,8,8,0,,True,False,False
+2026-12-01 17:08:46,momence,Studio 130,Valencia,Studio130,136560345,Total Form ,2026-12-01 19:00,50,8,8,0,,True,False,False
+2026-12-01 17:08:46,momence,Studio 130,Valencia,Studio130,136560370,Total Form ,2026-12-01 20:00,50,8,7,1,,False,False,False
+2026-12-01 17:08:46,momence,Barrefit,Diagonal,Gracia,146926294,☀️ GRACIA sala SOL: Barre Flow 🍑🍑🍑,2026-12-01 17:00,60,19,14,5,,False,False,False
+2026-12-01 17:08:46,momence,Barrefit,Diagonal,Gracia,139555994,🌙 GRACIA sala LUNA: Barre Flow 🍑🍑🍑,2026-12-01 17:30,60,19,17,2,,False,False,False
+2026-12-01 17:08:46,momence,Barrefit,Diagonal,Gracia,146926262,☀️ GRACIA sala SOL: Slow Burn 🍑🍑,2026-12-01 18:30,60,19,19,0,,True,False,False
+2026-12-01 17:08:46,momence,Barrefit,Diagonal,Gracia,139562634,🌙 GRACIA sala LUNA: Floor Barre 🍑🍑,2026-12-01 19:00,60,17,15,2,,False,False,False
+2026-12-01 17:08:46,momence,Barrefit,Diagonal,Gracia,146926284,☀️ GRACIA sala SOL: Barre Flow 🍑🍑🍑,2026-12-01 20:00,60,19,19,0,,True,False,False
+2026-12-01 17:08:46,momence,BeatCore Chamberí,Chamberí,BeatCore Chamberi,142308394,Essentials beatcore (Intermediate),2026-12-01 17:00,50,6,3,3,,False,False,False
+2026-12-01 17:08:46,momence,BeatCore Chamberí,Chamberí,BeatCore Chamberi,142308515,Essentials beatcore (Intermediate),2026-12-01 18:00,50,6,4,2,,False,False,False
+2026-12-01 17:08:46,momence,BeatCore Chamberí,Chamberí,BeatCore Chamberi,142308486,Essentials beatcore (Intermediate),2026-12-01 19:00,50,6,3,3,,False,False,False
+2026-12-01 17:08:46,momence,BeatCore Chamberí,Chamberí,BeatCore Chamberi,142308569,Essentials beatcore (Intermediate),2026-12-01 20:00,50,6,0,6,,False,False,False
+2026-12-01 17:08:46,momence,BeatCore Salamanca,Salamanca,BeatCore Salamanca,142302833,Essential beatcore (intermediate),2026-12-01 17:15,50,6,1,5,,False,False,False
+2026-12-01 17:08:46,momence,BeatCore Salamanca,Salamanca,BeatCore Salamanca,142302703,Essential beatcore (intermediate),2026-12-01 18:15,50,6,0,6,,False,False,False
+2026-12-01 17:08:46,momence,BeatCore Salamanca,Salamanca,BeatCore Salamanca,142302636,Essential beatcore (intermediate),2026-12-01 19:15,50,6,2,4,,False,False,False
+2026-12-01 17:08:46,momence,BeatCore Salamanca,Salamanca,BeatCore Salamanca,142302929,Essential beatcore (intermediate),2026-12-01 20:15,50,6,0,6,,False,False,False
+2026-12-01 17:08:46,momence,BeatCore Salamanca,Salamanca,BeatCore Salamanca,142302958,Essential beatcore (intermediate),2026-12-01 21:00,50,6,0,6,,False,True,False
+2026-12-01 17:08:46,momence,BeatCore Diagonal,Diagonal,beatcore,143760129,Essentials beatcore,2026-12-01 17:30,50,8,6,2,,False,False,False
+2026-12-01 17:08:46,momence,BeatCore Diagonal,Diagonal,Personal. ,143760690,Personal.,2026-12-01 18:00,50,4,0,4,,False,False,False
+2026-12-01 17:08:46,momence,BeatCore Diagonal,Diagonal,beatcore,143760182,Essentials beatcore,2026-12-01 18:40,50,8,6,2,,False,False,False
+2026-12-01 17:08:46,momence,BeatCore Diagonal,Diagonal,Personal. ,143760745,Personal.,2026-12-01 19:00,50,4,0,4,,False,False,False
+2026-12-01 17:08:46,momence,BeatCore Diagonal,Diagonal,beatcore,143760285,Advance beatcore,2026-12-01 19:50,50,8,2,6,,False,False,False
+2026-12-01 17:08:46,momence,BeatCore Diagonal,Diagonal,Personal. ,143760822,Personal.,2026-12-01 20:00,50,4,0,4,,False,False,False
+2026-12-01 17:08:46,momence,BeatCore Ruzafa,Valencia,beatcore Ruzafa,140363659,Essentials BeatCore (Intermediate),2026-12-01 17:00,50,7,6,1,,False,False,False
+2026-12-01 17:08:46,momence,BeatCore Ruzafa,Valencia,beatcore Ruzafa,141701573,Essentials BeatCore (Intermediate),2026-12-01 18:00,50,7,7,0,,True,False,False
+2026-12-01 17:08:46,momence,BeatCore Ruzafa,Valencia,beatcore Ruzafa,140010089,Basic BeatCore (Beginners),2026-12-01 19:00,50,7,4,3,,False,False,False
+2026-12-01 17:08:46,momence,BeatCore Ruzafa,Valencia,beatcore Ruzafa,141701621,Essentials BeatCore (Intermediate),2026-12-01 20:00,50,7,4,3,,False,False,False
+2026-12-01 17:08:46,momence,the melt,Chamberí,the melt,144958112,total body upper,2026-12-01 18:20,50,7,4,3,,False,False,False
+2026-12-01 17:08:46,momence,the melt,Chamberí,the melt,144963199,ADVANCED: total body upper,2026-12-01 19:30,50,7,7,0,,True,False,False
+2026-12-01 17:08:46,momence,Cerclé Studio,Salamanca,Hermosilla,143150615,Barré,2026-12-01 17:00,50,12,8,4,,False,False,False
+2026-12-01 17:08:46,momence,Cerclé Studio,Salamanca,Valdebebas,143148819,Tone/Tonificación,2026-12-01 18:05,50,15,6,9,,False,False,False
+2026-12-01 17:08:46,momence,Cerclé Studio,Salamanca,Hermosilla,139972814,Barré,2026-12-01 18:05,50,12,7,5,,False,False,False
+2026-12-01 17:08:46,momence,Cerclé Studio,Salamanca,Valdebebas,127723789,Bosu Barré,2026-12-01 19:10,50,15,7,8,,False,False,False
+2026-12-01 17:08:46,momence,Cerclé Studio,Salamanca,Hermosilla,139977413,Bosu Barré,2026-12-01 19:10,50,10,7,3,,False,False,False
+2026-12-01 17:08:46,momence,Cerclé Studio,Salamanca,Valdebebas,127727389,Barré,2026-12-01 20:15,50,15,5,10,,False,False,False
+2026-12-01 17:08:46,momence,Cerclé Studio,Salamanca,Hermosilla,139980551,Barré,2026-12-01 20:15,50,12,12,0,,True,False,False
+2026-12-01 17:08:46,mindbody,esBarre,Chamberí,esBarre,e79cea3c-a78b-4bd3-83ba-54a527da9686,esPush,2026-12-01 17:30,50,23,12,11,15,False,False,
+2026-12-01 17:08:46,mindbody,esBarre,Chamberí,esBarre,77564ea6-ad3d-434e-a809-3637e5bf5deb,esPush,2026-12-01 18:30,50,23,6,17,19,False,False,
+2026-12-01 17:08:46,mindbody,esBarre,Chamberí,esBarre,84fae862-863c-4149-b04a-0624a9b794ab,esPush,2026-12-01 19:30,50,23,14,9,20,False,False,
+2026-12-01 17:08:46,mindbody,esBarre,Chamberí,esBarre,cc9078c7-f41f-4364-a85d-1d80255b55b8,esPush,2026-12-01 20:35,50,23,7,16,19,False,False,
+2026-12-01 17:08:46,mindbody,City Pilates,Chamberí,City Pilates,54fd2eb9-e641-4075-8812-56677e9d4745,Mayores 2d,2026-12-01 17:30,60,,,10,10,False,False,
+2026-12-01 17:08:46,mindbody,City Pilates,Chamberí,City Pilates,b95bcec5-a223-4785-be61-2c03b07574f2,Mayores 2d,2026-12-01 17:30,60,,,13,6,False,False,
+2026-12-01 17:08:46,mindbody,City Pilates,Chamberí,City Pilates,b76c676e-1bf0-4822-a7a7-ec97eaa1c034,Combo 2d,2026-12-01 18:30,60,,,6,10,False,False,
+2026-12-01 17:08:46,mindbody,City Pilates,Chamberí,City Pilates,cc430391-74f2-44f6-b511-71285172fe2c,Combo 2d,2026-12-01 18:30,60,,,,,,False,
+2026-12-01 17:08:46,mindbody,City Pilates,Chamberí,City Pilates,a38950bf-7154-4298-af4a-5c9522e00e86,Combo 2d ,2026-12-01 19:30,60,,,,,,False,
+2026-12-01 17:08:46,mindbody,City Pilates,Chamberí,City Pilates,febda895-77f2-4c2b-9dd9-5d474ba5f9ed,Combo 2d,2026-12-01 19:30,60,,,3,9,False,False,
+2026-12-01 17:08:46,mindbody,City Pilates,Chamberí,City Pilates,54c2bf21-4dbb-4f99-9f6c-c6ed981a06b4,Combo 2d,2026-12-01 19:30,60,,,,,,False,
+2026-12-01 17:08:46,mindbody,City Pilates,Chamberí,City Pilates,b06b61da-2e24-4504-9689-1ff37e604ae3,Combo 2d,2026-12-01 20:30,60,,,,,,False,
+2026-12-01 17:08:46,mindbody,City Pilates,Chamberí,City Pilates,6f244b81-85e2-4c59-b9c3-93842d16c0b4,Combo 2d,2026-12-01 20:30,60,,,10,10,False,False,
+2026-12-01 17:08:46,mindbody,Soma club,Chamberí,Soma club,5de12d15-3aa6-4a1b-8253-075993f45534,Pilates Reformer,2026-12-01 17:30,50,,,5,6,False,False,
+2026-12-01 17:08:46,mindbody,Soma club,Chamberí,Soma club,7db9705d-de0b-4155-95fe-3892cc19fbaa,Pilates Reformer,2026-12-01 18:30,50,,,5,6,False,False,
+2026-12-01 17:08:46,mindbody,Soma club,Chamberí,Soma club,591ba73f-7d16-4b37-9726-98249bc2c7a9,Pilates Reformer,2026-12-01 19:30,50,,,4,6,False,False,
+2026-12-01 17:08:46,mindbody,Soma club,Chamberí,Soma club,42432e1c-28a0-4509-9877-b8e971793129,Pilates Reformer,2026-12-01 20:30,50,,,5,6,False,False,
+2026-12-01 17:08:46,mindbody,Hot Yoga Madrid,Chamberí,Hot Yoga Madrid,0e3a6517-59b0-44c8-a2f7-8fbe0d9eaa8e,Hot Vinyasa Flow,2026-12-01 18:10,75,,,17,26,False,False,
+2026-12-01 17:08:46,mindbody,Hot Yoga Madrid,Chamberí,Hot Yoga Madrid,c8391f84-3843-4287-80cb-c9e053e6f5ca,Hot Vinyasa Flow,2026-12-01 19:30,75,,,1,21,False,False,
+2026-12-01 17:08:46,mindbody,FS8 Chamberi,Chamberí,FS8 Chamberi,e6541e89-82dd-4e62-b8c5-cc1f3d8e737d,FS8 ReformX,2026-12-01 18:10,50,,,7,7,False,False,
+2026-12-01 17:08:46,mindbody,FS8 Chamberi,Chamberí,FS8 Chamberi,faa92480-5bb4-41d4-9fd2-53383da9e7ee,FS8 ReformX,2026-12-01 19:20,50,,,9,14,False,False,
+2026-12-01 17:08:46,mindbody,GONG,Chamberí,GONG,25349ce9-6282-4692-9a3f-60e6c1d88d33,Iyengar,2026-12-01 18:00,75,,,9,13,False,False,
+2026-12-01 17:08:46,mindbody,GONG,Chamberí,GONG,2db54aff-7f4f-41cc-8841-d3a930663df5,Barre,2026-12-01 18:30,60,,,0,7,True,False,
+2026-12-01 17:08:46,mindbody,GONG,Chamberí,GONG,b98e7875-dc09-4e83-838d-760af03b6ae0,Hatha Vinyasa,2026-12-01 19:30,90,,,10,18,False,False,
+2026-12-01 17:08:46,mindbody,GONG,Chamberí,GONG,8b9f0599-6ade-4dc6-828a-99713e445ae8,Pilates dinámico,2026-12-01 19:30,60,,,1,10,False,False,
+2026-12-01 17:08:46,mindbody,GONG,Chamberí,GONG,e637dc76-9e9a-4072-8793-07bca187af2d,Barre,2026-12-01 19:30,60,,,0,9,True,False,
+2026-12-01 17:08:46,mindbody,GONG,Chamberí,GONG,218ac493-7a8c-4b36-a59a-0646c09700cd,Barre,2026-12-01 20:30,60,,,6,10,False,False,
+2026-12-01 17:08:46,mindbody,PT FitLab,Chamberí,PT FitLab,184eb07b-e17e-4f5e-80a5-4ede10b2f893,Yin Yoga,2026-12-01 19:15,60,6,2,4,6,False,False,
+2026-12-01 17:08:46,mindbody,PT FitLab,Chamberí,PT FitLab,5a2a2570-7a30-4b90-8c35-239d7b02ec2f,FunctionalTraining,2026-12-01 19:30,60,6,4,2,3,False,False,
+2026-12-01 17:08:46,mindbody,PT FitLab,Chamberí,PT FitLab,c73182f1-fa62-4bf6-a856-122fca9bfb1d,CrossTraining,2026-12-01 20:30,60,6,2,4,5,False,False,
+2026-12-01 17:08:46,mindbody,Solid Studio Chamberí,Chamberí,Solid Studio Chamberí,8416374a-6bce-4725-8c17-730a92729a70,Core and Back,2026-12-01 17:00,50,,,9,9,False,False,
+2026-12-01 17:08:46,mindbody,Solid Studio Chamberí,Chamberí,Solid Studio Chamberí,0ee6d4e2-3986-4068-9351-c2e27ee61741,Iron Booty,2026-12-01 18:00,50,,,5,7,False,False,
+2026-12-01 17:08:46,mindbody,Solid Studio Chamberí,Chamberí,Solid Studio Chamberí,83c4bbbf-4218-43d0-8bf7-72e7574bf0e6,FLOOR Sculpt,2026-12-01 18:30,50,,,4,9,False,False,
+2026-12-01 17:08:46,mindbody,Solid Studio Chamberí,Chamberí,Solid Studio Chamberí,b91652dd-8a3d-4888-94ca-09dbe0defb2d,Cardio Sculpt,2026-12-01 19:00,50,,,1,6,False,False,
+2026-12-01 17:08:46,mindbody,Solid Studio Chamberí,Chamberí,Solid Studio Chamberí,823ecd52-578e-43e7-a293-37777ffb5968,FLOOR Sculpt,2026-12-01 19:40,50,,,5,11,False,False,
+2026-12-01 17:08:46,mindbody,Solid Studio Chamberí,Chamberí,Solid Studio Chamberí,2ff91490-78a2-4642-abea-a2a915481971,Toned Arms,2026-12-01 20:00,50,,,2,9,False,False,
+2026-12-01 17:08:46,mindbody,Solid Studio Chamberí,Chamberí,Solid Studio Chamberí,8ebf7beb-4f60-45fc-96fb-205fad9b66e1,Core and Back,2026-12-01 21:00,50,,,7,9,False,False,
+2026-12-01 17:08:46,mindbody,Lean Barre Studio,Chamberí,Lean Barre Studio,aa606ad5-b4ed-4e32-96db-ea2786d0ad3d,Lean Barre - Sculpt ,2026-12-01 17:10,50,15,10,5,12,False,False,
+2026-12-01 17:08:46,mindbody,Lean Barre Studio,Chamberí,Lean Barre Studio,c536e406-b487-40fc-9c27-a382395cf27b,Lean Barre - Sculpt ,2026-12-01 18:20,50,16,16,0,,True,False,
+2026-12-01 17:08:46,mindbody,Lean Barre Studio,Chamberí,Lean Barre Studio,cc6c3e09-3688-466d-b676-136d82171aee,Lean Barre - Sculpt ,2026-12-01 19:25,50,16,16,0,,True,False,
+2026-12-01 17:08:46,mindbody,Lean Barre Studio,Chamberí,Lean Barre Studio,26fa4d41-2228-4a50-ae0f-7bcf61bae32f,Lean Barre - Sculpt ,2026-12-01 20:30,50,16,16,0,,True,False,
+2026-12-01 17:08:46,mindbody,barrelatte,Chamberí,barrelatte,5dfcdace-0928-4a5d-97a8-2bdc816ec1e3,Espresso Shot,2026-12-01 16:50,50,,,4,8,False,False,
+2026-12-01 17:08:46,mindbody,barrelatte,Chamberí,barrelatte,b0afbf7f-da92-43d3-9f28-989e2f3866db,Matcha Latte (sculpt pilates),2026-12-01 18:00,50,,,2,10,False,False,
+2026-12-01 17:08:46,mindbody,barrelatte,Chamberí,barrelatte,ea6607ca-1d4c-4290-8772-1849b761fc64,Flat White,2026-12-01 19:10,50,,,0,5,True,False,
+2026-12-01 17:08:46,mindbody,barrelatte,Chamberí,barrelatte,f97a0cf8-175d-4b20-ad8f-18d4482c74ad,Espresso Shot,2026-12-01 20:15,50,,,0,5,True,False,
+2026-12-01 17:08:46,mindbody,Solid Studio Tribunal,Chamberí,Solid Studio Tribunal,2df61029-8ed4-4aed-bba0-c9403d92a450,Cardio Sculpt,2026-12-01 17:00,50,,,5,9,False,False,
+2026-12-01 17:08:46,mindbody,Solid Studio Tribunal,Chamberí,Solid Studio Tribunal,c2a3738e-6a62-4511-91ec-8ab99116f42e,Core and Back,2026-12-01 18:00,50,,,,,,False,
+2026-12-01 17:08:46,mindbody,Solid Studio Tribunal,Chamberí,Solid Studio Tribunal,13c75992-47dd-4260-924c-ee69ef8b1414,Iron Booty,2026-12-01 19:00,50,,,,,,False,
+2026-12-01 17:08:46,mindbody,Solid Studio Tribunal,Chamberí,Solid Studio Tribunal,44c90c6e-97a2-463f-92d6-a0326d03e7e6,Toned Arms,2026-12-01 20:00,50,,,,,,False,
+2026-12-01 17:08:46,mindbody,Solid Studio Tribunal,Chamberí,Solid Studio Tribunal,c6b06db4-cc32-4537-ad10-7e0d2e1ee5ed,Iron Booty,2026-12-01 21:00,50,,,7,10,False,False,
+2026-12-01 17:08:46,mindbody,Royal Barre,Chamberí,Royal Barre,7c65df76-5fcb-4459-baf9-78a67b90bd2d,Royal Barre,2026-12-01 18:00,45,,,15,10,False,False,
+2026-12-01 17:08:46,mindbody,Royal Barre,Chamberí,Royal Barre,77bade63-754c-4f37-9700-9ee6abe8880b,Royal Barre,2026-12-01 19:00,45,,,11,10,False,False,
+2026-12-01 17:08:46,mindbody,Royal Barre,Chamberí,Royal Barre,04e07917-0ce0-4923-823a-a95ee6887533,Royal Barre,2026-12-01 20:00,45,,,15,10,False,False,
+2026-12-01 17:08:46,mindbody,Inhala Hot Yoga,Chamberí,Inhala Hot Yoga,f7f0e8fd-fded-4339-9361-117cf0e6cb95,Hot Core · Abdomen,2026-12-01 17:15,45,28,5,23,26,False,False,
+2026-12-01 17:08:46,mindbody,Inhala Hot Yoga,Chamberí,Inhala Hot Yoga,fe520107-a05e-4b9c-856e-48d1370a1807,Hot Vinyasa Yoga,2026-12-01 18:15,75,28,12,16,26,False,False,
+2026-12-01 17:08:46,mindbody,Inhala Hot Yoga,Chamberí,Inhala Hot Yoga,26aa83e6-f7bc-4617-bcda-7c39b97dfcfc,Bikram Yoga,2026-12-01 20:00,90,28,6,22,27,False,False,
+2026-12-01 17:08:46,mindbody,Body Koncept,Salamanca,Body Koncept,290d8879-01f2-4abf-b5e7-689547a55e59,Special Strength - Sala de fuerza,2026-12-01 17:00,60,,,5,6,False,False,
+2026-12-01 17:08:46,mindbody,Body Koncept,Salamanca,Body Koncept,5c8ddabb-04ee-4186-9a02-da231c2b7f86,Intensity - Sala de Pilates ,2026-12-01 18:30,60,,,8,8,False,False,
+2026-12-01 17:08:46,mindbody,Body Koncept,Salamanca,Body Koncept,ae7288b1-49c0-42bd-9f20-c2453dbc8bf3,Vital Move - Sala de Pilates,2026-12-01 19:30,60,,,3,7,False,False,
+2026-12-01 17:08:46,mindbody,SQUARE Fitness Studio Goya,Salamanca,SQUARE Fitness Studio Goya,6aea44a1-d3e2-4842-a9e8-84546f1ca591,Upper Body | Performance  · GAIN,2026-12-01 18:10,50,16,10,6,12,False,False,
+2026-12-01 17:08:46,mindbody,SQUARE Fitness Studio Goya,Salamanca,SQUARE Fitness Studio Goya,56436c1a-3c86-48b4-8112-df00aaa11177,Upper Body | Performance  · GAIN,2026-12-01 19:15,50,16,9,7,16,False,False,
+2026-12-01 17:08:46,mindbody,SQUARE Fitness Studio Goya,Salamanca,SQUARE Fitness Studio Goya,ac43bffe-3c7a-4986-93a8-8ce8bba7f740,Upper Body | Performance  · GAIN,2026-12-01 20:20,50,16,3,13,16,False,False,
+2026-12-01 17:08:46,mindbody,VYV Vive Pilates,Salamanca,VYV Vive Pilates,21127c6c-3570-4fd3-b1ff-6c459a7d31ab,SUELO,2026-12-01 18:00,50,7,5,2,3,False,False,
+2026-12-01 17:08:46,mindbody,VYV Vive Pilates,Salamanca,VYV Vive Pilates,904f4665-66c2-4bef-abca-07622a6a7c2b,MAYORES,2026-12-01 18:00,50,7,3,4,,False,False,
+2026-12-01 17:08:46,mindbody,VYV Vive Pilates,Salamanca,VYV Vive Pilates,993458f1-1570-4afb-a4dd-f9b91296a460,SUELO,2026-12-01 19:00,50,7,2,5,3,False,False,
+2026-12-01 17:08:46,mindbody,VYV Vive Pilates,Salamanca,VYV Vive Pilates,152e2a8d-1476-4f4a-af8a-4bc3914abe74,Maquinas,2026-12-01 20:00,50,7,3,4,3,False,False,
+2026-12-01 17:08:46,mindbody,Orangetheory Velázquez,Salamanca,Orangetheory Velázquez,a8393802-e490-4144-a159-927164976f57,Strength 50 (Lower),2026-12-01 18:15,50,13,3,10,10,False,False,
+2026-12-01 17:08:46,mindbody,Orangetheory Velázquez,Salamanca,Orangetheory Velázquez,657b8b6f-166b-4a52-93c6-cc352a122011,Tread 50,2026-12-01 18:15,50,13,1,12,12,False,False,
+2026-12-01 17:08:46,mindbody,Orangetheory Velázquez,Salamanca,Orangetheory Velázquez,da3b9ba7-2f89-43d1-b2a5-ff6c923c94c6,Orange 60 Minute,2026-12-01 19:30,60,26,7,19,20,False,False,
+2026-12-01 17:08:46,mindbody,Orangetheory Velázquez,Salamanca,Orangetheory Velázquez,ffbd92b2-24e2-4bea-8336-9a296c1d0dcc,Orange 60 Minute,2026-12-01 20:45,60,26,1,25,25,False,False,
+2026-12-01 17:08:46,mindbody,Garota Club,Salamanca,Garota Club,a6e1c93e-b417-4d30-b64e-3de44b8cd4a6,Full Body - Lagree Microformer,2026-12-01 18:30,50,,,4,5,False,False,
+2026-12-01 17:08:46,mindbody,Garota Club,Salamanca,Garota Club,27117013-aa31-4cdf-bf4e-22faf8f0b00e,Full Body - Lagree Microformer,2026-12-01 19:40,50,,,4,5,False,False,
+2026-12-01 17:08:46,mindbody,Corazón Studio,Salamanca,Corazón Studio,36a11670-5d2b-469a-aef3-42cc3325d814,Sculpt | Heated Class,2026-12-01 17:00,50,,,1,10,False,False,
+2026-12-01 17:08:46,mindbody,Corazón Studio,Salamanca,Corazón Studio,499ada71-2753-479c-b584-d9cbf1ef3af8,Corazon Body Bar | Heated Class,2026-12-01 18:20,50,,,1,19,False,False,
+2026-12-01 17:08:46,mindbody,Corazón Studio,Salamanca,Corazón Studio,2e389da9-0efd-4355-b878-8d6807896f9e,Power Flow | Heated Class,2026-12-01 19:30,50,,,13,21,False,False,
+2026-12-01 17:08:46,mindbody,PULS,Salamanca,PULS,a507d2c7-e24c-4ac4-9a53-c9aa37988337,Relax & Recovery: Cosmos,2026-12-01 17:15,50,,,1,1,False,False,
+2026-12-01 17:08:46,mindbody,PULS,Salamanca,PULS,f88ed25b-83ab-4fdb-aa80-79ba6192ceb8,Relax & Recovery: Infrared Sauna,2026-12-01 17:15,50,,,1,1,False,False,
+2026-12-01 17:08:46,mindbody,PULS,Salamanca,PULS,50ba6303-c3a2-4992-a2ba-f621e3a98d3c,Relax & Recovery: Recovery Room,2026-12-01 17:15,50,,,2,2,False,False,
+2026-12-01 17:08:46,mindbody,PULS,Salamanca,PULS,3fa58c28-ebf1-4e7d-be0e-3da4b85ec8cc,Relax & Recovery: Cosmos,2026-12-01 18:15,50,,,1,1,False,False,
+2026-12-01 17:08:46,mindbody,PULS,Salamanca,PULS,cdd3c638-4363-4e29-bee0-a186d034c29c,Relax & Recovery: Recovery Room,2026-12-01 18:15,50,,,2,2,False,False,
+2026-12-01 17:08:46,mindbody,PULS,Salamanca,PULS,cdc57586-d518-48cf-829f-77c73b17a0b2,Relax & Recovery: Infrared Sauna,2026-12-01 18:15,50,,,1,1,False,False,
+2026-12-01 17:08:46,mindbody,PULS,Salamanca,PULS,d32d9872-d467-466f-ba1e-4b633cdf422e,Strength: Like An Athlete,2026-12-01 18:15,50,,,9,11,False,False,
+2026-12-01 17:08:46,mindbody,PULS,Salamanca,PULS,cb748b8f-aa52-4e17-b478-d48babedccaf,Barre Sculpt,2026-12-01 18:15,50,,,10,10,False,False,
+2026-12-01 17:08:46,mindbody,PULS,Salamanca,PULS,d78b258b-fd1c-46b7-a861-d959baf906d5,Relax & Recovery: Cosmos,2026-12-01 19:20,50,,,0,0,True,False,
+2026-12-01 17:08:46,mindbody,PULS,Salamanca,PULS,f6014df9-3806-4e24-8e79-0c9b8a4c3126,Relax & Recovery: Infrared Sauna,2026-12-01 19:20,50,,,1,1,False,False,
+2026-12-01 17:08:46,mindbody,PULS,Salamanca,PULS,0662862b-b077-43ca-be9d-d5891956741b,Relax & Recovery: Recovery Room,2026-12-01 19:20,50,,,2,2,False,False,
+2026-12-01 17:08:46,mindbody,PULS,Salamanca,PULS,84cd5f24-ccde-4978-9f55-7c1a2b470c9f,Strength & Conditioning: Like a Hybrid Athlete,2026-12-01 19:20,50,,,11,13,False,False,
+2026-12-01 17:08:46,mindbody,PULS,Salamanca,PULS,c8823736-a1b5-473d-902b-c697f6decdc5,Pilates Sculpt,2026-12-01 19:20,50,,,7,10,False,False,
+2026-12-01 17:08:46,mindbody,PULS,Salamanca,PULS,c8a41b3a-1316-46e7-8e07-eb1056ebb703,Relax & Recovery: Cosmos,2026-12-01 20:20,50,,,0,0,True,False,
+2026-12-01 17:08:46,mindbody,PULS,Salamanca,PULS,96206e3e-a8d1-4522-a23e-dd8343819622,Relax & Recovery: Infrared Sauna,2026-12-01 20:20,50,,,1,1,False,False,
+2026-12-01 17:08:46,mindbody,PULS,Salamanca,PULS,f5326d59-6cca-4674-b64b-f71714d847a5,Relax & Recovery: Recovery Room,2026-12-01 20:20,50,,,2,2,False,False,
+2026-12-01 17:08:46,mindbody,PULS,Salamanca,PULS,3b019f40-b25d-4e61-b5b3-ddee23b0ad26,Strength: Like An Athlete,2026-12-01 20:20,50,,,13,15,False,False,
+2026-12-01 17:08:46,mindbody,Estiro Estudio,Salamanca,Estiro Estudio,c2850852-0ee0-4198-82e8-61e066a73f2b,Estiramiento Personal - 25 minutos,2026-12-01 17:00,30,,,1,3,False,False,
+2026-12-01 17:08:46,mindbody,Estiro Estudio,Salamanca,Estiro Estudio,4a76b6b3-90bc-440b-adf3-33492098f966,Estiramiento Personal - 25 minutos,2026-12-01 17:30,30,,,3,3,False,False,
+2026-12-01 17:08:46,mindbody,Estiro Estudio,Salamanca,Estiro Estudio,00839c71-5e65-4dd2-aee9-73f2d724240a,Estiramiento Personal - 25 minutos,2026-12-01 18:00,30,,,1,3,False,False,
+2026-12-01 17:08:46,mindbody,Estiro Estudio,Salamanca,Estiro Estudio,6e02dd61-8e73-48c5-8c2a-f8803ded1c56,Estiramiento Personal - 25 minutos,2026-12-01 18:30,30,,,1,3,False,False,
+2026-12-01 17:08:46,mindbody,Estiro Estudio,Salamanca,Estiro Estudio,1aeab812-d396-4756-a267-a8cd278b786d,Estiramiento Personal - 25 minutos,2026-12-01 19:00,30,,,0,3,True,False,
+2026-12-01 17:08:46,mindbody,Estiro Estudio,Salamanca,Estiro Estudio,c1df4893-4b29-4506-a346-4c3de2354524,Estiramiento Personal - 25 minutos,2026-12-01 19:30,30,,,0,3,True,False,
+2026-12-01 17:08:46,mindbody,Estiro Estudio,Salamanca,Estiro Estudio,0d9f9507-ce23-430e-b714-a64eff0a0a13,Estiramiento Personal - 25 minutos,2026-12-01 20:00,30,,,1,3,False,False,
+2026-12-01 17:08:46,mindbody,Estiro Estudio,Salamanca,Estiro Estudio,e31a0751-25fb-459c-8b01-fb9daacc03ff,Estiramiento Personal - 25 minutos,2026-12-01 20:30,30,,,2,3,False,False,
+2026-12-01 17:08:46,mindbody,Kore Lab,Salamanca,Kore Lab,062a678b-730d-4bb3-b5ed-46a18f9f0562,Intro to Lagree,2026-12-01 17:30,50,,,10,10,False,False,
+2026-12-01 17:08:46,mindbody,Kore Lab,Salamanca,Kore Lab,d9fe055e-07d2-45e2-8fd4-6a8b8c0bd3e5,Sculpt | Heated,2026-12-01 18:00,50,,,3,7,False,False,
+2026-12-01 17:08:46,mindbody,Kore Lab,Salamanca,Kore Lab,90af04df-111a-463d-bcb2-ea93befd94dd,Classic Lagree ,2026-12-01 18:30,50,,,0,10,True,False,
+2026-12-01 17:08:46,mindbody,Kore Lab,Salamanca,Kore Lab,e6fc2c47-f5d5-4700-9303-646f9c0c70d7,Tone | Heated,2026-12-01 19:15,50,,,4,7,False,False,
+2026-12-01 17:08:46,mindbody,Kore Lab,Salamanca,Kore Lab,65654675-27dc-497b-b232-4f543c710ad4,Classic Lagree ,2026-12-01 19:30,50,,,6,10,False,False,
+2026-12-01 17:08:46,mindbody,Fitclub Collective,Salamanca,Fitclub Collective,22c63393-8e6a-4c15-8e96-e6c277ab8488,Pilates x RED METHOD,2026-12-01 17:00,60,,,4,10,False,False,
+2026-12-01 17:08:46,mindbody,Fitclub Collective,Salamanca,Fitclub Collective,7e927a4e-6066-4fc4-8b5f-b57e50b493f7,"Sculpt: Legs, Glutes & Abs",2026-12-01 17:30,60,,,0,8,True,False,
+2026-12-01 17:08:46,mindbody,Fitclub Collective,Salamanca,Fitclub Collective,e22eedf1-3996-4020-bc9d-a139eccf157e,Abs & Arms (Advanced),2026-12-01 18:05,60,,,3,14,False,False,
+2026-12-01 17:08:46,mindbody,Fitclub Collective,Salamanca,Fitclub Collective,f72ab769-66ca-416c-b03f-228e57a165df,BBE SCULPT,2026-12-01 18:30,60,,,0,10,True,False,
+2026-12-01 17:08:46,mindbody,Fitclub Collective,Salamanca,Fitclub Collective,b2576b8c-5b32-464d-b2c3-bba994850ea9,Barre Strength,2026-12-01 19:10,60,,,0,15,True,False,
+2026-12-01 17:08:46,mindbody,Fitclub Collective,Salamanca,Fitclub Collective,303489f3-8dd9-4415-8582-c206034b19ec,"Sculpt: Legs, Glutes & Abs",2026-12-01 19:30,60,,,0,7,True,False,
+2026-12-01 17:08:46,mindbody,Fitclub Collective,Salamanca,Fitclub Collective,6f28ce1a-628d-4b96-844d-a61567a3dca4,"Sculpt: Legs, Glutes & Abs",2026-12-01 20:30,60,,,2,8,False,False,
+2026-12-01 17:08:46,mindbody,Fitclub Collective,Salamanca,Fitclub Collective,28c7cb69-ea0f-4b48-a226-a40437ac63dd,Tight & Toned,2026-12-01 20:30,60,,,2,15,False,False,
+2026-12-01 17:08:46,mindbody,Solid Studio Barrio Salamanca,Salamanca,Solid Studio Barrio Salamanca,9d470197-2bc1-4ea2-8d9f-65c0218ff41e,Cardio Sculpt,2026-12-01 17:00,50,,,2,4,False,False,
+2026-12-01 17:08:46,mindbody,Solid Studio Barrio Salamanca,Salamanca,Solid Studio Barrio Salamanca,c42739fe-8c1a-4025-8207-c261ca7c8a25,Iron Booty,2026-12-01 18:00,50,,,2,5,False,False,
+2026-12-01 17:08:46,mindbody,Solid Studio Barrio Salamanca,Salamanca,Solid Studio Barrio Salamanca,50a2e4d0-794a-42b6-bfa2-2e4d8504844b,Toned Arms,2026-12-01 19:00,50,,,2,3,False,False,
+2026-12-01 17:08:46,mindbody,Solid Studio Barrio Salamanca,Salamanca,Solid Studio Barrio Salamanca,27886ac9-1b1d-4fbb-afb3-f58544a97a70,FLOOR Sculpt,2026-12-01 19:30,50,,,8,12,False,False,
+2026-12-01 17:08:46,mindbody,Solid Studio Barrio Salamanca,Salamanca,Solid Studio Barrio Salamanca,4b7725a8-4f0f-4284-a53e-ccaf77a7e8a9,Lower Body,2026-12-01 20:00,50,,,3,3,False,False,
+2026-12-01 17:08:46,mindbody,Solid Studio Barrio Salamanca,Salamanca,Solid Studio Barrio Salamanca,39b0fc58-e782-440e-a04e-04558bf9c3e1,Core and Back,2026-12-01 21:00,50,,,2,5,False,False,
+2026-12-01 17:08:46,mindbody,The Nomad Club,Salamanca,The Nomad Club,abbc0aed-eee9-49cb-a560-ac8461f5d6b2,MEGAREFORMER Sweat,2026-12-01 17:00,60,,,7,8,False,False,
+2026-12-01 17:08:46,mindbody,The Nomad Club,Salamanca,The Nomad Club,ab373404-ffac-45ea-b30b-0b69abc17ccf,MEGAREFORMER Arms & Abs,2026-12-01 18:00,60,,,6,6,False,False,
+2026-12-01 17:08:46,mindbody,The Nomad Club,Salamanca,The Nomad Club,fa8ac989-ff63-45a7-bb5a-1f694eb4bbec,HIIT Full Body (E.Funcional),2026-12-01 18:30,60,,,5,10,False,False,
+2026-12-01 17:08:46,mindbody,The Nomad Club,Salamanca,The Nomad Club,e24f660d-3c0b-4627-9121-713532901077,MEGAREFORMER Sculpt,2026-12-01 19:00,60,,,1,5,False,False,
+2026-12-01 17:08:46,mindbody,The Nomad Club,Salamanca,The Nomad Club,383a847e-45bd-4be1-a344-d2deeaac290f, MAT Pilates Sculpt,2026-12-01 19:00,60,,,6,10,False,False,
+2026-12-01 17:08:46,mindbody,The Nomad Club,Salamanca,The Nomad Club,65e0747d-bc1f-427c-962b-c5dea334df2f,MEGAREFORMER Sweat,2026-12-01 20:00,60,,,5,8,False,False,
+2026-12-01 17:08:46,mindbody,HOM House of Movement,Salamanca,HOM House of Movement,42cec5d5-6a2d-4332-86f6-fdedf0151461,Pilates Reformer,2026-12-01 17:00,50,4,2,2,2,False,False,
+2026-12-01 17:08:46,mindbody,HOM House of Movement,Salamanca,HOM House of Movement,28468dd1-8902-4abc-be9c-f50158fedbd9,Pilates Reformer,2026-12-01 18:00,50,4,2,2,3,False,False,
+2026-12-01 17:08:46,mindbody,HOM House of Movement,Salamanca,HOM House of Movement,c1ec0e4f-53aa-4c46-9570-5199884ebd47,Pilates Mat Sculpt,2026-12-01 18:00,50,14,13,1,6,False,False,
+2026-12-01 17:08:46,mindbody,HOM House of Movement,Salamanca,HOM House of Movement,e39dda2f-b712-486c-a7bf-29bbf659edd2,Pilates Reformer,2026-12-01 19:00,50,4,3,1,2,False,False,
+2026-12-01 17:08:46,mindbody,HOM House of Movement,Salamanca,HOM House of Movement,e57d9514-69bd-4ecf-9cda-72544ee048d4,Barre Form,2026-12-01 19:10,50,18,18,0,11,True,False,
+2026-12-01 17:08:46,mindbody,HOM House of Movement,Salamanca,HOM House of Movement,14e2267f-b4d4-45c6-8319-24a9bbec5ee5,Pilates Reformer,2026-12-01 20:00,50,4,4,0,1,True,False,
+2026-12-01 17:08:46,mindbody,HOM House of Movement,Salamanca,HOM House of Movement,51987eca-db42-4e88-8474-e16a44907f55,Barre Form,2026-12-01 20:15,50,18,10,8,12,False,False,
+2026-12-01 17:08:46,mindbody,Tabula Rasa,Diagonal,Tabula Rasa,eb412e4e-27d8-4c13-bb2c-40a134a95208,Barre Core,2026-12-01 18:10,50,,,6,10,False,False,
+2026-12-01 17:08:46,mindbody,Tabula Rasa,Diagonal,Tabula Rasa,54395581-9206-47ca-8bcc-79dcfcee2038,Burn Pilates,2026-12-01 19:10,50,,,0,2,True,False,
+2026-12-01 17:08:46,mindbody,Tabula Rasa,Diagonal,Tabula Rasa,a50e0683-1938-48b0-b746-42bb80e3ed27,Abs & Glutes [CLAR i CATALÀ] x González & Co,2026-12-01 20:10,50,,,0,3,True,False,
+2026-12-01 17:08:46,mindbody,Tabula Rasa,Diagonal,Tabula Rasa,bd47db99-ab69-4221-8c25-0cf346aed94d,Abs & Glutes [CLAR i CATALÀ] x González & Co,2026-12-01 20:10,50,,,1,2,False,False,
+2026-12-01 17:08:46,mindbody,ADN Pilates,Diagonal,ADN Pilates,86fd43e8-4393-41f9-9028-80ddc565bd51,Pilates Reformer,2026-12-01 17:00,60,,,0,6,True,False,
+2026-12-01 17:08:46,mindbody,ADN Pilates,Diagonal,ADN Pilates,fb89528a-a42d-41fa-bb98-db46f36c5d33,Pilates Reformer,2026-12-01 18:00,60,,,1,6,False,False,
+2026-12-01 17:08:46,mindbody,ADN Pilates,Diagonal,ADN Pilates,718970df-3c2d-4956-99d3-f703ef51ce83,Pilates Reformer,2026-12-01 19:00,60,,,0,6,True,False,
+2026-12-01 17:08:46,mindbody,ADN Pilates,Diagonal,ADN Pilates,eb3e656b-a9ca-4759-8044-4f2c1e478113,Pilates Reformer,2026-12-01 20:00,60,,,0,4,True,False,
+2026-12-01 17:08:46,mindbody,Prepnation,Diagonal,Prepnation,e61bc8de-d2d3-4d7e-84f9-f407fd9b2959,HYROX STRENGTH (EN),2026-12-01 18:15,60,,,,,,False,
+2026-12-01 17:08:46,mindbody,Prepnation,Diagonal,Prepnation,ef190918-ede2-4af7-9674-e0356d56d1a0,HYROX STRENGTH (EN),2026-12-01 19:30,60,,,0,3,True,False,
+2026-12-01 17:08:46,mindbody,Prepnation,Diagonal,Prepnation,60377175-596f-4745-918a-e9a65c7c171c,HYROX STRENGTH (EN),2026-12-01 20:30,60,,,7,7,False,False,
+2026-12-01 17:08:46,mindbody,Pampa Studio,Diagonal,Pampa Studio,933b25c4-57a1-484d-9d08-25740121fc15,Reformer: Essential +,2026-12-01 17:00,50,5,2,3,4,False,False,
+2026-12-01 17:08:46,mindbody,Pampa Studio,Diagonal,Pampa Studio,bd12557f-e22c-4fa5-a6fd-6d746717f48e,Tower: Fit ++ (ENG) ,2026-12-01 17:00,50,5,3,2,3,False,False,
+2026-12-01 17:08:46,mindbody,Pampa Studio,Diagonal,Pampa Studio,75948818-3669-465f-b737-e13345e7e4b6,Reformer: Essential +,2026-12-01 18:00,50,5,5,0,1,True,False,
+2026-12-01 17:08:46,mindbody,Pampa Studio,Diagonal,Pampa Studio,a9dfc527-768a-47eb-a6f2-6c5908a0c6db,Tower: Essential + (ENG),2026-12-01 18:00,50,5,4,1,1,False,False,
+2026-12-01 17:08:46,mindbody,Pampa Studio,Diagonal,Pampa Studio,874e188f-c1c8-47c6-bb74-bdf0287dbd2e,Reformer: Explosive +++,2026-12-01 19:00,50,5,5,0,2,True,False,
+2026-12-01 17:08:46,mindbody,Pampa Studio,Diagonal,Pampa Studio,fa25ed29-429c-40d9-a84b-7befc520bdf8,Tower: Fit ++ (ENG) ,2026-12-01 19:00,50,5,5,0,1,True,False,
+2026-12-01 17:08:46,mindbody,Pampa Studio,Diagonal,Pampa Studio,266b367a-4e40-424b-b18f-5e325323b80b,Reformer: Flow ++,2026-12-01 20:00,50,5,5,0,1,True,False,
+2026-12-01 17:08:46,mindbody,Fit Lovas Neptú,Diagonal,Fit Lovas Neptú,5889d316-9f83-4de3-9c9c-cb42a2113bc5,Strength,2026-12-01 17:15,60,16,13,3,8,False,False,
+2026-12-01 17:08:46,mindbody,Fit Lovas Neptú,Diagonal,Fit Lovas Neptú,e8b43140-c073-41b1-9dc5-450aa868897d,Empowering,2026-12-01 18:15,60,18,15,3,7,False,False,
+2026-12-01 17:08:46,mindbody,Fit Lovas Neptú,Diagonal,Fit Lovas Neptú,9d0398dc-8e19-4de9-bd89-1c6c315bc4ca,Strength,2026-12-01 19:15,60,16,16,0,12,True,False,
+2026-12-01 17:08:46,mindbody,Fit Lovas Neptú,Diagonal,Fit Lovas Neptú,cff7f097-b317-43a4-9856-d79a91c34329,"Running Lovas Club (salimos desde: Monumento rius i taulet, al final del passeig de lluís companys)",2026-12-01 19:30,60,15,2,13,13,False,False,
+2026-12-01 17:08:46,mindbody,Fit Lovas Neptú,Diagonal,Fit Lovas Neptú,626f2716-d266-4efb-a129-afc4d45fa77b,Empowering,2026-12-01 20:15,60,18,10,8,10,False,False,
+2026-12-01 17:08:46,mindbody,Casa Focco,Diagonal,Casa Focco,8db3a148-9bd0-4d30-a1af-c4474e9f8cdd,Reformer Burn,2026-12-01 17:00,50,,,9,10,False,False,
+2026-12-01 17:08:46,mindbody,Casa Focco,Diagonal,Casa Focco,6e02631d-c5bf-4075-afc7-baeb8170e4a5,Fuerza Upper Body,2026-12-01 17:10,50,,,2,11,False,False,
+2026-12-01 17:08:46,mindbody,Casa Focco,Diagonal,Casa Focco,96852b81-e1a5-46fc-8ae1-2db047ec8d51,Reformer Burn,2026-12-01 18:00,50,,,0,4,True,False,
+2026-12-01 17:08:46,mindbody,Casa Focco,Diagonal,Casa Focco,c4e25f43-e85f-48fc-9366-60db903d4284,Fuerza Upper Body,2026-12-01 18:10,50,,,0,12,True,False,
+2026-12-01 17:08:46,mindbody,Casa Focco,Diagonal,Casa Focco,0ab558b8-406f-4b40-8cff-a695560c2af4,Reformer Burn,2026-12-01 19:00,50,,,0,5,True,False,
+2026-12-01 17:08:46,mindbody,Casa Focco,Diagonal,Casa Focco,31760bbf-48ac-4721-971b-633addb14fa4,Fuerza Upper Body,2026-12-01 19:10,50,,,0,7,True,False,
+2026-12-01 17:08:46,mindbody,Casa Focco,Diagonal,Casa Focco,3f0e6dd7-22e6-4f76-9955-2d8f0c96a768,Reformer Burn,2026-12-01 20:00,50,,,0,7,True,False,
+2026-12-01 17:08:46,mindbody,Casa Focco,Diagonal,Casa Focco,419fbfd1-cde7-4e48-9379-8b09a0a8b5c1,Fuerza Upper Body,2026-12-01 20:10,50,,,1,8,False,False,
+2026-12-01 17:08:46,mindbody,Concept Barre Neptú,Diagonal,Concept Barre Neptú,3f26ad42-f8c2-40c9-b259-d70799d40f51,ISOMETRIC BARRE,2026-12-01 17:30,50,26,17,9,16,False,False,
+2026-12-01 17:08:46,mindbody,Concept Barre Neptú,Diagonal,Concept Barre Neptú,8691e981-c60c-4e9c-8a97-35b2357b7d03,MAT MADNESS,2026-12-01 18:30,50,26,26,0,5,True,False,
+2026-12-01 17:08:46,mindbody,Concept Barre Neptú,Diagonal,Concept Barre Neptú,a6c706b1-c0eb-40e7-adcd-3d1d45a0d3aa,CARDIO BARRE,2026-12-01 19:30,50,26,26,0,8,True,False,
+2026-12-01 17:08:46,mindbody,Concept Barre Neptú,Diagonal,Concept Barre Neptú,283f0157-bbed-44d3-ba95-2ed9799f46c5, PROGRESSIVE WEIGHT,2026-12-01 20:30,50,26,16,10,15,False,False,
+2026-12-01 17:08:46,mindbody,Concept Barre Eixample,Diagonal,Concept Barre Eixample,4cbfd06e-25b2-4bd1-b122-cf31ecd2b23d,CARDIO BARRE,2026-12-01 17:00,50,27,13,14,18,False,False,
+2026-12-01 17:08:46,mindbody,Concept Barre Eixample,Diagonal,Concept Barre Eixample,6b196eb6-8bc8-4ff6-81f3-0fa9d7ace772,ATHLETIC PILATES,2026-12-01 17:30,50,5,3,2,2,False,False,
+2026-12-01 17:08:46,mindbody,Concept Barre Eixample,Diagonal,Concept Barre Eixample,c97595be-43c5-4ec5-b1d9-f711959e7a7f,89º FAHRENHEIT,2026-12-01 17:30,50,12,12,0,0,True,False,
+2026-12-01 17:08:46,mindbody,Concept Barre Eixample,Diagonal,Concept Barre Eixample,63aad908-b7e7-46d2-88a0-bc6b879468b6,ISOMETRIC BARRE,2026-12-01 18:00,50,27,27,0,4,True,False,
+2026-12-01 17:08:46,mindbody,Concept Barre Eixample,Diagonal,Concept Barre Eixample,54f450eb-8d38-4964-8a35-e02689f72c85,PROGRESSIVE WEIGHT,2026-12-01 18:30,50,12,12,0,7,True,False,
+2026-12-01 17:08:46,mindbody,Concept Barre Eixample,Diagonal,Concept Barre Eixample,0f2e96fd-ac97-4b63-b505-e6f73810fc2b,ATHLETIC PILATES,2026-12-01 18:30,50,5,2,3,3,False,False,
+2026-12-01 17:08:46,mindbody,Concept Barre Eixample,Diagonal,Concept Barre Eixample,1d08716d-fc15-4c23-8067-7481e4263143,ISOMETRIC BARRE,2026-12-01 19:00,50,27,26,1,5,False,False,
+2026-12-01 17:08:46,mindbody,Concept Barre Eixample,Diagonal,Concept Barre Eixample,18ef9077-8011-4f82-bf85-0577c4807a58,89º FAHRENHEIT,2026-12-01 19:30,50,12,9,3,3,False,False,
+2026-12-01 17:08:46,mindbody,Concept Barre Eixample,Diagonal,Concept Barre Eixample,4b91c43d-30e6-4402-abed-806a794dfa4a,ATHLETIC PILATES,2026-12-01 19:30,50,5,5,0,2,True,False,
+2026-12-01 17:08:46,mindbody,Concept Barre Eixample,Diagonal,Concept Barre Eixample,2feda058-e124-4f22-b252-291765f4f0da,MAT MADNESS,2026-12-01 20:00,50,23,18,5,11,False,False,
+2026-12-01 17:08:46,mindbody,Concept Barre Eixample,Diagonal,Concept Barre Eixample,b22829c9-defe-474c-b668-a3069077b400,PROGRESSIVE WEIGHT,2026-12-01 20:30,50,12,10,2,3,False,False,
+2026-12-01 17:08:46,mindbody,Nexes Gràcia,Diagonal,Nexes Gràcia,9ece55ee-6096-420f-b89c-e493ea8e4f7a,REFORMER & CADILLAC .,2026-12-01 17:30,55,12,11,1,1,False,False,
+2026-12-01 17:08:46,mindbody,Nexes Gràcia,Diagonal,Nexes Gràcia,de6868e8-11fb-4c82-a3bd-d8b65061e0e2,REFORMER & CADILLAC .,2026-12-01 18:30,55,12,6,6,7,False,False,
+2026-12-01 17:08:46,mindbody,Nexes Gràcia,Diagonal,Nexes Gràcia,835b5201-c961-49ab-af1c-fb8e062ed773,FIT FUERZA,2026-12-01 18:30,55,10,0,10,,False,True,
+2026-12-01 17:08:46,mindbody,Nexes Gràcia,Diagonal,Nexes Gràcia,8f4af480-700e-45af-b046-1b8018aa37cf,REFORMER & CADILLAC .,2026-12-01 19:30,55,12,6,6,7,False,False,
+2026-12-01 17:08:46,mindbody,VICTAS,Diagonal,VICTAS,fd569e4a-d3e9-492b-bd95-4a090213a7a8,Sculpt Barre,2026-12-01 17:30,60,,,6,9,False,False,
+2026-12-01 17:08:46,mindbody,VICTAS,Diagonal,VICTAS,7b207430-84bc-4f99-81e2-a5d5eca78ca1,Dynamic Reformer,2026-12-01 18:30,60,,,0,1,True,False,
+2026-12-01 17:08:46,mindbody,VICTAS,Diagonal,VICTAS,cacafd8f-b26d-47e9-87af-eef9d6fcd1e5,Build (fuerza + cardio),2026-12-01 18:45,60,,,1,4,False,False,
+2026-12-01 17:08:46,mindbody,VICTAS,Diagonal,VICTAS,e02766ef-43a6-4fea-8253-17ef5f020182,Power Reformer,2026-12-01 19:45,60,,,1,5,False,False,
+2026-12-01 17:08:46,mindbody,VICTAS,Diagonal,VICTAS,bc1ad40e-6ad6-4ee0-8e45-09a7bb83b52e,Flow (resistencia + flexibilidad),2026-12-01 20:00,60,,,6,9,False,False,
+2026-12-01 17:08:46,mindbody,Let's Rise,Diagonal,Let's Rise,d33ae5bf-4e0a-4dcf-a475-48859d984519,Sunset Sweat  (Upper & core),2026-12-01 17:15,45,,,7,9,False,False,
+2026-12-01 17:08:46,mindbody,Let's Rise,Diagonal,Let's Rise,32da3e48-471d-45a5-a9fb-39744f19dd83,Full Strength (Upper & Core),2026-12-01 18:15,45,,,6,8,False,False,
+2026-12-01 17:08:46,mindbody,Let's Rise,Diagonal,Let's Rise,cb767729-534f-40ef-bb2f-a7fba10e8309,Bad bunny sweat (Upper & core),2026-12-01 19:15,45,,,4,6,False,False,
+2026-12-01 17:08:46,mindbody,F45 Aribau,Diagonal,F45 Aribau,c33eb322-9181-469a-a3f3-65a034488322,Checkmate,2026-12-01 17:30,45,,,22,22,False,False,
+2026-12-01 17:08:46,mindbody,F45 Aribau,Diagonal,F45 Aribau,1476e850-19bd-4639-99ce-c015dd8127fb,Checkmate,2026-12-01 18:30,45,,,4,7,False,False,
+2026-12-01 17:08:46,mindbody,F45 Aribau,Diagonal,F45 Aribau,31f85323-0de0-4009-b8ff-2f031ea30e42,Checkmate,2026-12-01 19:30,45,,,21,24,False,False,
+2026-12-01 17:08:46,mindbody,Iron Studios,Diagonal,Iron Studios,13c0985a-00ae-407b-a328-5a8203aa782a,"Abs, Buns & Legs (Reformer) . ",2026-12-01 18:00,50,,,8,11,False,False,
+2026-12-01 17:08:46,mindbody,Iron Studios,Diagonal,Iron Studios,7c469ee2-7bfd-4a49-8032-093af0418e21,Iron Booty (Mat),2026-12-01 18:30,50,,,5,13,False,False,
+2026-12-01 17:08:46,mindbody,Iron Studios,Diagonal,Iron Studios,646285b9-5f2e-4140-b770-92564d9461c1,"Arms, Abs & Back (Reformer) .",2026-12-01 19:00,50,,,0,10,True,False,
+2026-12-01 17:08:46,mindbody,Iron Studios,Diagonal,Iron Studios,b4fd86ae-f2a3-45b0-a17c-06c5c9241dde,Cardio Sculpt (Mat),2026-12-01 19:30,50,,,1,12,False,False,
+2026-12-01 17:08:46,mindbody,Iron Studios,Diagonal,Iron Studios,8d6f18c0-8ed7-4d6e-a876-3811fbd9885a, Full Burning (Reformer) .,2026-12-01 20:00,50,,,7,13,False,False,
+2026-12-01 17:08:46,mindbody,Orangetheory Aribau,Diagonal,Orangetheory Aribau,4a054fee-23a1-4205-bae9-3be17366cf54,Orange 60,2026-12-01 17:00,60,24,12,12,14,False,False,
+2026-12-01 17:08:46,mindbody,Orangetheory Aribau,Diagonal,Orangetheory Aribau,bcf26e5d-6eaa-41f7-894f-3c99e8ac41f1,Orange 60,2026-12-01 18:05,60,30,17,13,15,False,False,
+2026-12-01 17:08:46,mindbody,Orangetheory Aribau,Diagonal,Orangetheory Aribau,bc3dbcc4-ff40-4c41-89dd-7197aaaa620d,Orange HYROX 60 Min 2G,2026-12-01 19:10,60,24,24,0,1,True,False,
+2026-12-01 17:08:46,mindbody,Orangetheory Aribau,Diagonal,Orangetheory Aribau,362d6b59-467d-4002-9b5f-a7301a461a33,Orange 60,2026-12-01 20:15,60,24,11,13,13,False,False,
+2026-12-01 17:08:46,mindbody,Wellnest Studio,Valencia,Wellnest Studio,d222fc70-eaef-4728-b408-c2638eee5a8e,Hot Pilates,2026-12-01 19:00,45,,,2,6,False,False,
+2026-12-01 17:08:46,mindbody,Wellnest Studio,Valencia,Wellnest Studio,5d397759-df43-40f2-9b87-d51cc9ce9875,Hot Strength,2026-12-01 20:00,45,,,0,7,True,False,
+2026-12-01 17:08:46,mindbody,Bikram Hot Yoga La Finca Roja,Valencia,Bikram Hot Yoga La Finca Roja,b4f8e556-00c0-4f28-a810-63ec95f45674,Hot Yoga 75,2026-12-01 18:00,75,24,7,17,18,False,False,
+2026-12-01 17:08:46,mindbody,Bikram Hot Yoga La Finca Roja,Valencia,Bikram Hot Yoga La Finca Roja,9959f744-c2a9-41ff-94cb-2213a6cc3c11,Hot HIIT Pilates,2026-12-01 20:00,60,24,16,8,17,False,False,
+2026-12-01 17:08:46,bsport,Victoria Studio,Salamanca,18537,35540492,Pilates Reformer,2026-12-01 17:00,50,5,,,,False,,False
+2026-12-01 17:08:46,bsport,Victoria Studio,Chamberí,18488,35538383,Pilates Reformer,2026-12-01 18:00,50,6,,,,False,,False
+2026-12-01 17:08:46,bsport,Victoria Studio,Salamanca,18537,35540545,Pilates Reformer,2026-12-01 18:00,50,5,,,,False,,False
+2026-12-01 17:08:46,bsport,Victoria Studio,Salamanca,18537,35540598,Pilates Reformer,2026-12-01 19:00,50,5,,,,False,,False
+2026-12-01 17:08:46,bsport,Victoria Studio,Chamberí,18488,35538448,Pilates Reformer,2026-12-01 19:00,50,5,,,,False,,False
+2026-12-01 17:08:46,bsport,Victoria Studio,Chamberí,18508,35812128,Yoga,2026-12-01 19:00,60,12,,,,False,,False
+2026-12-01 17:08:46,bsport,Victoria Studio,Salamanca,18537,35540694,Pilates Reformer,2026-12-01 20:00,50,5,,,,False,,False
+2026-12-01 17:08:46,bsport,Victoria Studio,Chamberí,18508,46255981,Yoga,2026-12-01 20:00,60,10,,,,False,,False
+2026-12-01 17:08:46,bsport,Victoria Studio,Chamberí,18488,35538503,Pilates Reformer,2026-12-01 20:00,50,6,,,,False,,False
+2026-12-01 17:08:46,bsport,Batelier Studio,Chamberí,12490,43528727,Sculpt Barre,2026-12-01 18:15,50,9,,,,True,,False
+2026-12-01 17:08:46,bsport,Batelier Studio,Salamanca,12489,43433452,Sculpt Barre,2026-12-01 18:15,50,10,,,,False,,False
+2026-12-01 17:08:46,bsport,Batelier Studio,Salamanca,12489,43433579,Sculpt Barre,2026-12-01 19:15,50,10,,,,False,,False
+2026-12-01 17:08:46,bsport,Batelier Studio,Chamberí,12490,45826301,Sculpt Barre,2026-12-01 19:15,50,9,,,,False,,False
+2026-12-01 17:08:46,bsport,Batelier Studio,Chamberí,12490,45843322,Sculpt Barre,2026-12-01 20:15,50,9,,,,False,,False
+2026-12-01 17:08:46,bsport,Batelier Studio,Salamanca,12489,43434803,Sculpt Barre,2026-12-01 20:15,50,10,,,,False,,False
+2026-12-01 17:08:46,bsport,Enjoy Gravity,Chamberí,13239,42092909,GRAVITY-SEMIPERSONAL,2026-12-01 17:00,60,6,,,,False,,False
+2026-12-01 17:08:46,bsport,Enjoy Gravity,Chamberí,13239,42093010,GRAVITY-FUNCIONAL,2026-12-01 18:00,50,8,,,,False,,False
+2026-12-01 17:08:46,bsport,Enjoy Gravity,Chamberí,13239,41892868,GRAVITY-FUNCIONAL,2026-12-01 19:00,50,8,,,,True,,False
+2026-12-01 17:08:46,bsport,Enjoy Gravity,Chamberí,13239,42093594,GRAVITY-FUNCIONAL,2026-12-01 20:00,50,8,,,,False,,False
+2026-12-01 17:08:46,bsport,KMT Studio,Chamberí,11491,45590766,Semi-Personal Functional Training,2026-12-01 18:15,45,5,,,,False,,False
+2026-12-01 17:08:46,bsport,KMT Studio,Chamberí,11491,45590668,Semi-Personal Functional Training,2026-12-01 19:00,45,5,,,,False,,False
+2026-12-01 17:08:46,bsport,KMT Studio,Chamberí,11491,45590701,Semi-Personal Functional Training,2026-12-01 19:45,45,3,,,,False,,False
+2026-12-01 17:08:46,bsport,VERDE Studio,Diagonal,19789,38783680,MAT - Sculpt (Strength & Control),2026-12-01 18:00,50,7,,,,False,,False
+2026-12-01 17:08:46,bsport,VERDE Studio,Diagonal,19789,38783786,REFORMER - Sculpt,2026-12-01 19:00,50,7,,,,False,,False
+2026-12-01 17:08:46,bsport,VERDE Studio,Diagonal,19789,38784007,REFORMER - Essential,2026-12-01 20:00,50,7,,,,False,,False
+2026-12-01 17:08:46,bsport,SHE Barre Gràcia,Diagonal,19209,36605332,Barre Tono,2026-12-01 17:15,60,13,,,,False,,False
+2026-12-01 17:08:46,bsport,SHE Barre Gràcia,Diagonal,19209,36605502,Barre Workout,2026-12-01 18:30,60,13,,,,False,,False
+2026-12-01 17:08:46,bsport,SHE Barre Gràcia,Diagonal,19209,36605616,Barre Tono,2026-12-01 19:45,60,13,,,,False,,False
+2026-12-01 17:08:46,bsport,Rohi by Kore Studio,Diagonal,21719,42319637,Mat Pilates Essence,2026-12-01 17:00,50,12,,,,False,,False
+2026-12-01 17:08:46,bsport,Rohi by Kore Studio,Diagonal,12503,30134515,Lagree Intermediate,2026-12-01 17:00,45,12,,,,False,,False
+2026-12-01 17:08:46,bsport,Rohi by Kore Studio,Diagonal,12503,30134601,Lagree Beginner ES/EN,2026-12-01 18:00,45,12,,,,False,,False
+2026-12-01 17:08:46,bsport,Rohi by Kore Studio,Diagonal,21719,42319826,ELEVATE BARRE,2026-12-01 18:15,50,12,,,,False,,False
+2026-12-01 17:08:46,bsport,Rohi by Kore Studio,Diagonal,12503,30134916,Lagree Intermediate,2026-12-01 19:00,45,12,,,,False,,False
+2026-12-01 17:08:46,bsport,Rohi by Kore Studio,Diagonal,21719,42319895,Power Mat Pilates,2026-12-01 19:15,50,14,,,,True,,False
+2026-12-01 17:08:46,bsport,Rohi by Kore Studio,Diagonal,12503,30135039,Lagree Intermediate,2026-12-01 20:00,45,12,,,,False,,False
+2026-12-01 17:08:46,bsport,Rohi by Kore Studio,Diagonal,21719,42814942,Rocket Yoga,2026-12-01 20:15,60,10,,,,False,,False
+2026-12-01 17:08:46,bsport,Core Studio,Diagonal,15688,30054748,Classic Reformer,2026-12-01 18:10,50,5,,,,True,,False
+2026-12-01 17:08:46,bsport,Core Studio,Diagonal,15706,29466025,Glutes & Abs,2026-12-01 19:10,50,11,,,,False,,False
+2026-12-01 17:08:46,bsport,Core Studio,Diagonal,15706,44620654,Barre Core,2026-12-01 20:10,50,10,,,,False,,False
+2026-12-01 17:08:46,bsport,Form Studio Pilates Club,Diagonal,17287,32495052,Reformer,2026-12-01 17:00,50,7,,,,False,,False
+2026-12-01 17:08:46,bsport,Form Studio Pilates Club,Diagonal,17287,32495669,Reformer SCULPT,2026-12-01 18:00,50,7,,,,True,,False
+2026-12-01 17:08:46,bsport,Form Studio Pilates Club,Diagonal,17287,32495792,Reformer SCULPT,2026-12-01 19:00,50,7,,,,True,,False
+2026-12-01 17:08:46,bsport,Form Studio Pilates Club,Diagonal,17287,32495898,Reformer SCULPT,2026-12-01 20:00,50,7,,,,True,,False
+2026-12-01 17:08:46,bsport,Dark Studio,Salamanca,16882,40424097,PILATES SCULPT,2026-12-01 18:10,50,8,,,,False,,False
+2026-12-01 17:08:46,bsport,Dark Studio,Salamanca,16882,40424209,FLOW SCULPT,2026-12-01 19:20,50,10,,,,True,,False
+2026-12-01 17:08:46,bsport,Dark Studio,Salamanca,16882,40424388,PILATES STRENGTH - Glutes & Legs,2026-12-01 20:30,50,9,,,,False,,False
+2026-12-01 17:08:46,bsport,The Sanctuary,Valencia,16717,45484321,PILATES SCULPT & FLOW,2026-12-01 17:15,50,12,,,,False,,False
+2026-12-01 17:08:46,bsport,The Sanctuary,Valencia,16717,45485025,STRENGTH & MOVE,2026-12-01 18:15,60,10,,,,False,,False
+2026-12-01 17:08:46,bsport,The Sanctuary,Valencia,16717,45881830,STRENGTH & MOVE,2026-12-01 19:15,60,1,,,,True,,False
+2026-12-01 17:08:46,bsport,Soma Club Ruzafa,Valencia,21646,40952126,Fit Pilates,2026-12-01 17:10,50,12,,,,False,,False
+2026-12-01 17:08:46,bsport,Soma Club Ruzafa,Valencia,21688,40964859,Classic Reformer,2026-12-01 17:10,50,6,,,,False,,False
+2026-12-01 17:08:46,bsport,Soma Club Ruzafa,Valencia,21646,41287338,Fitness Pilates,2026-12-01 17:10,50,12,,,,False,,False
+2026-12-01 17:08:46,bsport,Soma Club Ruzafa,Valencia,21688,41285530,Classic Reformer,2026-12-01 17:10,50,6,,,,True,,False
+2026-12-01 17:08:46,bsport,Soma Club Ruzafa,Valencia,21646,40952020,Burn Barre,2026-12-01 18:10,50,12,,,,False,,False
+2026-12-01 17:08:46,bsport,Soma Club Ruzafa,Valencia,21688,40964933,Classic Reformer,2026-12-01 18:10,50,6,,,,False,,False
+2026-12-01 17:08:46,bsport,Soma Club Ruzafa,Valencia,21688,41285722,Classic Reformer,2026-12-01 18:10,50,6,,,,False,,False
+2026-12-01 17:08:46,bsport,Soma Club Ruzafa,Valencia,21646,41287392,Burn Barre,2026-12-01 18:10,50,12,,,,True,,False
+2026-12-01 17:08:46,bsport,Soma Club Ruzafa,Valencia,21688,41395743,Power Reformer,2026-12-01 19:10,50,6,,,,False,,False
+2026-12-01 17:08:46,bsport,Soma Club Ruzafa,Valencia,21646,40939090,Classic Pilates,2026-12-01 19:10,50,12,,,,False,,False
+2026-12-01 17:08:46,bsport,Soma Club Ruzafa,Valencia,21688,40978624,Fit Reformer,2026-12-01 19:10,50,6,,,,False,,False
+2026-12-01 17:08:46,bsport,Soma Club Ruzafa,Valencia,21646,41286084,Classic Pilates,2026-12-01 19:10,50,12,,,,False,,False
+2026-12-01 17:08:46,bsport,Soma Club Ruzafa,Valencia,21646,41395546,Burn Barre,2026-12-01 20:00,50,12,,,,False,,False
+2026-12-01 17:08:46,bsport,Soma Club Ruzafa,Valencia,21688,41286274,Power Reformer,2026-12-01 20:10,50,6,,,,False,,False
+2026-12-01 17:08:46,bsport,Soma Club Ruzafa,Valencia,21646,40952073,Burn Barre,2026-12-01 20:10,50,12,,,,False,,False
+2026-12-01 17:08:46,bsport,Soma Club Ruzafa,Valencia,21688,40965749,Classic Reformer,2026-12-01 20:10,50,6,,,,False,,False
+2026-12-01 17:08:46,bsport,Aero Studio Seijaku,Valencia,20985,39911592,Pilates Reformer Classic,2026-12-01 17:30,60,7,,,,True,,False
+2026-12-01 17:08:46,bsport,Aero Studio Seijaku,Valencia,20985,39886798,Aero Pilates Mat,2026-12-01 17:30,60,17,,,,False,,False
+2026-12-01 17:08:46,bsport,Aero Studio Seijaku,Valencia,20985,39885336,Aero Yoga,2026-12-01 18:30,60,17,,,,False,,False
+2026-12-01 17:08:46,bsport,Aero Studio Seijaku,Valencia,20985,39911821,Pilates Reformer Classic,2026-12-01 18:30,60,7,,,,False,,False
+2026-12-01 17:08:46,bsport,Aero Studio Seijaku,Valencia,20985,39884326,Yoga CandleLight & Sound Bath,2026-12-01 19:30,75,20,,,,False,,False
+2026-12-01 17:08:46,bsport,AGMO,Chamberí,21229,42195773,Calistenia - Full Body,2026-12-01 17:00,50,11,,,,False,,False
+2026-12-01 17:08:46,bsport,AGMO,Chamberí,21229,39927674,Calistenia - Full Body,2026-12-01 18:00,50,11,,,,False,,False
+2026-12-01 17:08:46,bsport,AGMO,Chamberí,21229,39933121,Calistenia - Full Body,2026-12-01 19:00,50,11,,,,False,,False
+2026-12-01 17:08:46,bsport,AGMO,Chamberí,21229,40796299,Calistenia - Full Body,2026-12-01 20:00,49,11,,,,False,,False
+2026-12-01 17:08:46,bsport,Vibe Pilates & Fitness,Chamberí,15076,41855883,Fuerza & Mobility,2026-12-01 17:00,50,6,,,,False,,False
+2026-12-01 17:08:46,bsport,Vibe Pilates & Fitness,Chamberí,15078,33085814,Pilates Balance,2026-12-01 17:00,50,9,,,,False,,False
+2026-12-01 17:08:46,bsport,Vibe Pilates & Fitness,Chamberí,15077,33150142,Pilates Basic,2026-12-01 18:00,50,5,,,,False,,False
+2026-12-01 17:08:46,bsport,Vibe Pilates & Fitness,Chamberí,15078,33150199,Fit Pilates,2026-12-01 18:00,50,9,,,,False,,False
+2026-12-01 17:08:46,bsport,Vibe Pilates & Fitness,Chamberí,15077,34323730,Pilates Basic,2026-12-01 19:00,50,5,,,,True,,False
+2026-12-01 17:08:46,bsport,Vibe Pilates & Fitness,Chamberí,15077,33086786,Fit Pilates,2026-12-01 19:00,50,5,,,,False,,False
+2026-12-01 17:08:46,bsport,Vibe Pilates & Fitness,Chamberí,15076,45015326,Fuerza & Mobility,2026-12-01 19:00,50,6,,,,False,,False
+2026-12-01 17:08:46,bsport,Vibe Pilates & Fitness,Chamberí,15078,33150277,Fit Pilates,2026-12-01 19:00,50,9,,,,False,,False
+2026-12-01 17:08:46,bsport,Vibe Pilates & Fitness,Chamberí,15076,41874683,Barre & Aéreo,2026-12-01 20:00,50,6,,,,False,,False
+2026-12-01 17:08:46,bsport,Vibe Pilates & Fitness,Chamberí,15078,33087073,Pilates Dynamic,2026-12-01 20:00,50,9,,,,False,,False
+2026-12-01 17:08:46,bsport,Vibe Pilates & Fitness,Chamberí,15078,41889989,Fit Pilates,2026-12-01 21:00,50,9,,,,False,,False
+2026-12-01 17:08:46,bsport,Vibe Pilates & Fitness,Chamberí,15078,35015162,Pilates Balance,2026-12-01 21:00,50,7,,,,False,,False
+2026-12-01 17:08:46,glofox,Club Pilates Chamberí,Chamberí,Club Pilates Chamberí,6ae00e5ea51c8cf7bc0499d7,Joseph - Reformer Flow 1.0,2026-12-01 17:00,50,12,2,10,,False,,0
+2026-12-01 17:08:46,glofox,Club Pilates Chamberí,Chamberí,Club Pilates Chamberí,6af2f66b0472d2281e072d4e,Clara - Cardio Sculpt 1.5,2026-12-01 17:30,50,12,3,9,,False,,0
+2026-12-01 17:08:46,glofox,Club Pilates Chamberí,Chamberí,Club Pilates Chamberí,6ae00e5ea51c8cf7bc0499e4,Joseph -Circuit 1.5,2026-12-01 18:00,50,12,6,6,,False,,0
+2026-12-01 17:08:46,glofox,Club Pilates Chamberí,Chamberí,Club Pilates Chamberí,6ae00e5ea51c8cf7bc0499df,Clara - Reformer Flow 1.5,2026-12-01 18:30,50,12,12,0,,True,,0
+2026-12-01 17:08:46,glofox,Club Pilates Chamberí,Chamberí,Club Pilates Chamberí,6ae00e5ea51c8cf7bc0499d6,Joseph - Control 1.5,2026-12-01 19:00,50,12,12,0,,True,,1
+2026-12-01 17:08:46,glofox,Club Pilates Chamberí,Chamberí,Club Pilates Chamberí,6ae00e5ea51c8cf7bc0499dc,Clara - Reformer Flow 1.0,2026-12-01 19:30,50,12,9,3,,False,,0
+2026-12-01 17:08:46,glofox,Club Pilates Chamberí,Chamberí,Club Pilates Chamberí,6afbfba3386b4ff046035689,Joseph - Reformer Flow 2.0 VALIDACION PREVIA REQUERIDA,2026-12-01 20:00,50,12,1,11,,False,,0
+2026-12-01 17:08:46,glofox,Club Pilates Chamberí,Chamberí,Club Pilates Chamberí,6afc3140ea5dfc2646012abb,Clara - Reformer Flow 1.5,2026-12-01 20:30,50,12,4,8,,False,,0
+2026-12-01 17:08:46,glofox,Club Pilates Eixample,Diagonal,Club Pilates Eixample,6ae00daaa51c8cf7bc048838,Reformer Flow 2.0 (Requiere validación instructor),2026-12-01 17:30,50,12,5,7,,False,,0
+2026-12-01 17:08:46,glofox,Club Pilates Eixample,Diagonal,Club Pilates Eixample,6ae00da9a51c8cf7bc048832,Reformer Flow 1.5,2026-12-01 18:30,50,12,12,0,,True,,2
+2026-12-01 17:08:46,glofox,Club Pilates Eixample,Diagonal,Club Pilates Eixample,6ae00daaa51c8cf7bc048839,Cardio Sculpt 1.5,2026-12-01 19:30,50,12,4,8,,False,,0
+2026-12-01 17:08:46,glofox,Club Pilates Eixample,Diagonal,Club Pilates Eixample,6ae00da9a51c8cf7bc048835,Reformer Flow 1.0,2026-12-01 20:30,50,12,4,8,,False,,0
+2026-12-01 17:08:46,glofox,Club Pilates Goya,Salamanca,Club Pilates Goya,6b0edfb1bc572b34140187a6,Reformer Flow - Nivel 1.5,2026-12-01 17:30,50,12,1,11,,False,,0
+2026-12-01 17:08:46,glofox,Club Pilates Goya,Salamanca,Club Pilates Goya,6ae00ebfa51c8cf7bc04a3fd,Reformer Flow 1.0 ¡Especial Aniversario! Ven con un invitado,2026-12-01 18:30,50,12,10,2,,False,,0
+2026-12-01 17:08:46,glofox,Club Pilates Goya,Salamanca,Club Pilates Goya,6ae00ebfa51c8cf7bc04a403,Reformer Flow 2.0 (Se necesita validación de un instructor) Brindis especial de aniversario!,2026-12-01 19:30,50,12,6,6,,False,,0
+2026-12-01 17:08:46,glofox,Club Pilates Goya,Salamanca,Club Pilates Goya,6ae00ebfa51c8cf7bc04a400,Reformer Flow 1.5 ¡Especial Aniversario! Ven con un invitado,2026-12-01 20:30,50,12,10,2,,False,,0
+2026-12-01 17:08:46,glofox,Pomona Club Serrano,Salamanca,Pomona Club Serrano,6ad6d3dce93023fb9b0abcb6,Recovery - Sauna Finlandesa,2026-12-01 17:00,60,2,1,1,,False,,0
+2026-12-01 17:08:46,glofox,Pomona Club Serrano,Salamanca,Pomona Club Serrano,6ad6d3dce93023fb9b0abcb7,Recovery - Sauna Finlandesa,2026-12-01 18:00,30,2,0,2,,False,,0
+2026-12-01 17:08:46,glofox,Pomona Club Serrano,Salamanca,Pomona Club Serrano,6ad6d3dbe93023fb9b0abc9f,HIIT Resistance,2026-12-01 18:10,50,21,9,12,,False,,0
+2026-12-01 17:08:46,glofox,Pomona Club Serrano,Salamanca,Pomona Club Serrano,6ad6d3dde93023fb9b0abcbe,Recovery - Sauna Finlandesa,2026-12-01 18:30,30,2,0,2,,False,,0
+2026-12-01 17:08:46,glofox,Pomona Club Serrano,Salamanca,Pomona Club Serrano,6b0477e8a2b9fc55a0076978,Abs + Stretching,2026-12-01 18:30,50,20,10,10,,False,,0
+2026-12-01 17:08:46,glofox,Pomona Club Serrano,Salamanca,Pomona Club Serrano,6ad6d3dce93023fb9b0abcb8,Recovery - Sauna Finlandesa,2026-12-01 19:00,30,2,1,1,,False,,0
+2026-12-01 17:08:46,glofox,Pomona Club Serrano,Salamanca,Pomona Club Serrano,6ad6d3dce93023fb9b0abca0,HIIT Resistance,2026-12-01 19:10,50,21,9,12,,False,,0
+2026-12-01 17:08:46,glofox,Pomona Club Serrano,Salamanca,Pomona Club Serrano,6ad6d3dbe93023fb9b0abc99,Pilates Sculpt,2026-12-01 19:30,50,20,20,0,,True,,1
+2026-12-01 17:08:46,glofox,Pomona Club Serrano,Salamanca,Pomona Club Serrano,6ad6d3dde93023fb9b0abcbf,Recovery - Sauna Finlandesa,2026-12-01 19:30,30,2,2,0,,True,,0
+2026-12-01 17:08:46,glofox,Pomona Club Serrano,Salamanca,Pomona Club Serrano,6ad6d3dce93023fb9b0abcb9,Recovery - Sauna Finlandesa,2026-12-01 20:00,30,2,1,1,,False,,0
+2026-12-01 17:08:46,glofox,Pomona Club Serrano,Salamanca,Pomona Club Serrano,6b0477d79fa748829c00c82d,HYROX Strength,2026-12-01 20:10,50,18,18,0,,True,,2
+2026-12-01 17:08:46,glofox,Pomona Club Serrano,Salamanca,Pomona Club Serrano,6ad6d3dde93023fb9b0abcc0,Recovery - Sauna Finlandesa,2026-12-01 20:30,30,2,2,0,,True,,0
+2026-12-01 17:08:46,glofox,Pomona Club Serrano,Salamanca,Pomona Club Serrano,6b047e57460a5473af0f0109,Pilates Sculpt,2026-12-01 20:30,50,20,10,10,,False,,0
+2026-12-01 17:08:46,glofox,Pomona Club Serrano,Salamanca,Pomona Club Serrano,6ad6d3dde93023fb9b0abcc1,Recovery - Sauna Finlandesa,2026-12-01 21:00,30,2,1,1,,False,,0
+2026-12-01 17:08:46,marianatek,Sessions Studios,Salamanca,Salamanca,14524,Rihanna vs. Beyonce,2026-12-01 18:00,,26,10,16,,False,False,0
+2026-12-01 17:08:46,marianatek,Sessions Studios,Salamanca,Salamanca,14230,Cycle Sessions (English),2026-12-01 19:30,,26,18,8,,False,False,0
+2026-12-01 17:08:46,marianatek,Hotcore Studios Madrid,Salamanca,Madrid,19208,Hotcore Flow,2026-12-01 17:30,,26,17,9,,False,False,0
+2026-12-01 17:08:46,marianatek,Hotcore Studios Madrid,Salamanca,Madrid,19221,Hotcore Sculpt,2026-12-01 18:30,,21,21,0,,True,False,1
+2026-12-01 17:08:46,marianatek,Hotcore Studios Madrid,Salamanca,Madrid,19218,Hotcore Power,2026-12-01 19:00,,26,26,0,,True,False,1
+2026-12-01 17:08:46,marianatek,Hotcore Studios Madrid,Salamanca,Madrid,19216,Hotcore Power,2026-12-01 19:30,,21,21,0,,True,False,0
+2026-12-01 17:08:46,marianatek,Hotcore Studios Madrid,Salamanca,Madrid,19217,Hotcore Power,2026-12-01 20:00,,26,26,0,,True,False,0
+2026-12-01 17:08:46,marianatek,Hotcore Studios Barcelona,Diagonal,Barcelona,19228,Hotcore Power,2026-12-01 17:15,,23,11,12,,False,False,0
+2026-12-01 17:08:46,marianatek,Hotcore Studios Barcelona,Diagonal,Barcelona,19214,Hotcore Sculpt,2026-12-01 18:15,,23,23,0,,True,False,1
+2026-12-01 17:08:46,marianatek,Hotcore Studios Barcelona,Diagonal,Barcelona,19213,Hotcore Power,2026-12-01 19:15,,23,23,0,,True,False,0
+2026-12-01 17:08:46,marianatek,Hotcore Studios Barcelona,Diagonal,Barcelona,19211,Hotcore Sculpt,2026-12-01 20:15,,23,21,2,,False,False,0
+2026-12-01 17:08:46,marianatek,Barry's Madrid Salamanca,Salamanca,Madrid - Salamanca,2329110,🎄Powered by Celsius: Lower Focus (EN) (50 min)🎄,2026-12-01 18:15,,48,46,2,,False,False,
+2026-12-01 17:08:46,marianatek,Barry's Madrid Salamanca,Salamanca,Madrid - Salamanca,2329109,🎄Powered by Celsius: Lower Focus (EN) (50 min)🎄,2026-12-01 19:15,,48,35,13,,False,False,
+2026-12-01 17:08:46,marianatek,Barry's Madrid Salamanca,Salamanca,Madrid - Salamanca,2334337,🎄Powered by Celsius: Lower Focus (EN) (50 min)🎄,2026-12-01 20:15,,48,24,24,,False,False,
+2026-12-01 17:08:46,marianatek,RED SPOT VLC,Valencia,Valencia,8935,FORM — RED,2026-12-01 17:10,,11,3,8,,False,False,0
+2026-12-01 17:08:46,marianatek,RED SPOT VLC,Valencia,Valencia,8939,FLOW — RED,2026-12-01 18:10,,11,9,2,,False,False,0
+2026-12-01 17:08:46,marianatek,RED SPOT VLC,Valencia,Valencia,8944,FORM — RED,2026-12-01 19:10,,11,9,2,,False,False,0
