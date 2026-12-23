@@ -655,10 +655,16 @@ def proximas(snap, mapa, propios, festivos):
         return vacio
     s["kid"] = clave_clase(s)
     s["libres_n"] = pd.to_numeric(s["libres"], errors="coerce")
+    # última planificación de cada estudio (las fotos con más de 30 h de antelación solo las hace el plan a 7 días): si una
+    # clase no salió en ella, ya no está en la agenda (cancelada o quitada) y no se lista
+    lejos = snap[(snap["inicio_local"] - snap["captured_at"]) > pd.Timedelta(hours=30)]
+    ult_plan = lejos.groupby(["plataforma", "estudio", "sede"])["captured_at"].max().rename("ult_plan")
     maxlib = s.groupby(["plataforma", "estudio", "sede", "kid"])["libres_n"].max().rename("max_libres")
     s = s.sort_values("captured_at").groupby(["plataforma", "estudio", "sede", "kid"], as_index=False).tail(1)
     s = s.merge(maxlib, left_on=["plataforma", "estudio", "sede", "kid"], right_index=True, how="left")
     s = s[s["cancelada"].astype(str).str.lower() != "true"]
+    s = s.merge(ult_plan, left_on=["plataforma", "estudio", "sede"], right_index=True, how="left")
+    s = s[~(s["captured_at"] < s["ult_plan"] - pd.Timedelta(hours=1))]
     s = s.sort_values(["inicio_local", "estudio"]).reset_index(drop=True)
     cap = pd.to_numeric(s["capacidad"], errors="coerce")
     occ = pd.to_numeric(s["ocupadas"], errors="coerce")
@@ -684,6 +690,16 @@ def proximas(snap, mapa, propios, festivos):
     d_disc, i_disc = indexar(disc)
     d_ts, i_ts = indexar(s["captured_at"].dt.strftime("%d/%m %H:%M"))
     minutos = s["inicio_local"].dt.hour * 60 + s["inicio_local"].dt.minute
+    for e, z in zip(s["estudio"], s["centro_beatcore"]):      # web del estudio, para comprobar su horario
+        r = mapa.get(f"{e}|{z}")
+        w = r.get("web") if r is not None else None
+        if isinstance(w, str) and w.strip():
+            url = w.strip() if w.strip().startswith("http") else "https://" + w.strip()
+            for t in est_tab:
+                if t["n"] == r["estudio"] and t["z"] == z:
+                    t["url"] = url
+    # en Momence cada clase tiene su propia página pública
+    mid = [str(k).split(".")[0] if p == "momence" else "" for p, k in zip(s["plataforma"], s["clase_id"])]
     return {
         "n": len(s), "ahora": ahora.strftime("%Y-%m-%d %H:%M"),
         "dic": {"centro": d_centro, "plat": d_plat, "clase": d_clase, "fecha": d_fecha, "disc": d_disc, "ts": d_ts},
@@ -691,7 +707,7 @@ def proximas(snap, mapa, propios, festivos):
         "e": e_idx, "c": i_centro, "p": i_plat, "k": i_clase, "f": i_fecha, "d": i_disc, "t": i_ts,
         "w": lista(s["inicio_local"].dt.weekday), "h": lista(minutos),
         "a": lista(cap), "r": lista(res), "l": lista(lleno),
-        "af": lista(fuente), "fe": lista(pd.Series(fest)),
+        "af": lista(fuente), "fe": lista(pd.Series(fest)), "m": mid,
     }
 
 

@@ -161,6 +161,10 @@ table.heat td.vacio { background: transparent; }
 .bar { display: inline-block; height: 8px; border-radius: 4px; background: var(--comp); vertical-align: middle; margin-right: 6px; }
 .bar.a { background: var(--accent); }
 .chartbox { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 12px; position: relative; height: 340px; }
+.semana { display: grid; grid-template-columns: repeat(7, minmax(130px, 1fr)); gap: 6px; overflow-x: auto; margin: 10px 0 18px; }
+.semana h3 { font-size: 13px; margin: 0 0 6px; }
+.semana a, .semana span.c { display: block; font-size: 12px; line-height: 1.35; padding: 5px 7px; margin-bottom: 5px; border-radius: 8px; border: 1px solid rgb(var(--accent-rgb) / .3); color: inherit; text-decoration: none; }
+.semana a:hover { background: rgb(var(--accent-rgb) / .15); }
 .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
 iframe.mapa { width: 100%; height: 70vh; min-height: 420px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); }
 a { color: var(--accent); }
@@ -331,7 +335,7 @@ function montarFiltros() {
   $("#f-h1").innerHTML = horas.slice(1).map(([v, l]) => `<option value="${v}">${l}</option>`).join("");
   $("#f-h1").value = 24;
   $("#f-dias").innerHTML = DIAS.map((d, i) => `<label><input type="checkbox" data-d="${i}" checked>${d}</label>`).join("");
-  $("#f-f0").min = $("#f-f1").min = META.desde; $("#f-f0").max = $("#f-f1").max = META.hasta;
+  $("#f-f0").min = $("#f-f1").min = META.desde; $("#f-f0").max = $("#f-f1").max = (PX && PX.n) ? [...PX.dic.fecha].sort().pop() : META.hasta;
   estudiosSelect(); zonaSeg();
   $("#filtros").open = window.innerWidth > 700;
 }
@@ -634,7 +638,7 @@ function proximas() {
     const hh = String(Math.floor(P.h[i] / 60)).padStart(2, "0") + ":" + String(P.h[i] % 60).padStart(2, "0");
     const a = P.a[i], r = P.r[i];
     const row = { _i: i, fecha: f, hora: hh, centro: zn(P.dic.centro[P.c[i]]), estudio: e.n, propio: e.p, clase: P.dic.clase[P.k[i]],
-      disc: P.dic.disc[P.d[i]], plat: P.dic.plat[P.p[i]], aforo: a, est: P.af[i] === 1, res: r,
+      disc: P.dic.disc[P.d[i]], plat: P.dic.plat[P.p[i]], url: P.m && P.m[i] ? "https://momence.com/s/" + P.m[i] : (e.url || ""), aforo: a, est: P.af[i] === 1, res: r,
       ocup: r != null && a > 0 ? Math.min(1, r / a) : null, llena: P.l[i] == null ? null : P.l[i] === 1, foto: P.dic.ts[P.t[i]] };
     if (q && !(row.estudio + " " + row.clase + " " + row.disc).toLowerCase().includes(q)) continue;
     rows.push(row);
@@ -646,11 +650,25 @@ function proximas() {
     { k: "ocup", l: "Reservado ahora", n: 1, h: r => r.llena === true ? "<b>Llena</b>" : (r.ocup == null ? "–" : `<span class="bar ${r.propio ? "a" : ""}" style="width:${Math.round(r.ocup * 60)}px"></span>${pct(r.ocup)}`) },
     { k: "aforo", l: "Plazas ofrecidas", n: 1, f: (v, r) => v == null ? "–" : v + (r.est ? "*" : "") }, { k: "res", l: "Plazas reservadas", n: 1 },
     { k: "disc", l: "Disciplina" }, { k: "plat", l: "Plataforma" },
-    { k: "foto", l: "Último dato" }];
+    { k: "foto", l: "Último dato" },
+    { k: "url", l: "Comprobar", h: r => r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${r.plat === "momence" ? "Ver clase" : "Web"}</a>` : "–" }];
   if (!sortState["t-px"]) sortState["t-px"] = { k: "fecha", dir: 1 };
   const dias = [...new Set(P.dic.fecha)].sort();
   const kpi = (cl, v, t) => `<div class="kpi ${cl}"><b>${v}</b><span>${t}</span></div>`;
-  el.innerHTML = `<section><h2>Próximas clases y cuánto llevan reservado</h2>
+  // horario de un estudio, día a día, como se ve en su plataforma
+  const clave = r => r.estudio + " · " + r.centro;
+  const estudios = [...new Map(rows.map(r => [clave(r), r.propio])).entries()].sort((x, y) => y[1] - x[1] || x[0].localeCompare(y[0], "es")).map(x => x[0]);
+  const sel = estudios.includes(el.dataset.est) ? el.dataset.est : estudios[0];
+  const suyas = rows.filter(r => clave(r) === sel).sort((x, y) => (x.fecha + x.hora).localeCompare(y.fecha + y.hora));
+  const nomDia = f => new Date(f + "T12:00:00").toLocaleDateString("es-ES", { weekday: "short", day: "numeric", month: "numeric" });
+  const celda = r => { const t = `<b>${r.hora}</b> ${esc(r.clase)}<br>${r.res == null || r.aforo == null ? (r.llena ? "Llena" : "sin dato") : r.res + " de " + r.aforo + (r.est ? "*" : "")}`;
+    return r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${t}</a>` : `<span class="c">${t}</span>`; };
+  const semana = dias.slice(0, 7).map(d => `<div><h3>${nomDia(d)}</h3>${suyas.filter(r => r.fecha === d).map(celda).join("") || '<p class="meta">Sin clases</p>'}</div>`).join("");
+  el.innerHTML = `<section><h2>Horario de la semana</h2>
+    <ul class="meta"><li>Pulsa una clase para abrirla en su plataforma (en los estudios que no usan Momence se abre su web).</li><li>El número es lo reservado en la última foto.</li></ul>
+    <div class="row"><label>Estudio <select id="px-est">${estudios.map(n => `<option value="${esc(n)}"${n === sel ? " selected" : ""}>${esc(n)}</option>`).join("")}</select></label></div>
+    <div class="semana">${semana}</div></section>
+    <section><h2>Próximas clases y cuánto llevan reservado</h2>
     <p class="meta">Reservas en la última foto que tenemos de cada clase (columna "Último dato"). Aún pueden subir o bajar hasta que empiece la clase.</p>
     <div class="kpis">${kpi("a", pct(mA.ocup), "BeatCore: reservado ahora (" + mA.n + " clases)")}${kpi("b", pct(mB.ocup), "Competencia: reservado ahora (" + mB.n + " clases)")}</div>
     <div class="row"><label>Día <select id="px-dia"><option value="">Todos</option>${dias.map(d => `<option value="${d}"${d === dia ? " selected" : ""}>${d}</option>`).join("")}</select></label>
@@ -658,6 +676,7 @@ function proximas() {
     <span class="meta">${rows.length} clases</span></div>
     ${tabla("t-px", cols, rows, { limit: 400 })}
     <p class="nota">* plazas estimadas (Mindbody, cota inferior). Los filtros de arriba (centro, marca, estudio, disciplina, día, horas) también se aplican aquí. Última captura: ${esc(P.ahora)}.</p></section>`;
+  $("#px-est").addEventListener("change", e => { el.dataset.est = e.target.value; proximas(); });
   $("#px-dia").addEventListener("change", e => { el.dataset.dia = e.target.value; proximas(); });
   $("#px-q").addEventListener("input", e => { el.dataset.q = e.target.value; const p = e.target.selectionStart; proximas(); const n = $("#px-q"); n.focus(); n.setSelectionRange(p, p); });
   enlazarTabla(el, "t-px", proximas);
